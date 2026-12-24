@@ -54,12 +54,39 @@ def test_missing_document_is_not_a_disaster():
     assert decide("Morang Investigation Widens in Missing Land Title Deed Case", "", "Ratopati English").category != "Disasters"
 
 
+sys.path.insert(0, str(ROOT))
+from datetime import date, datetime  # noqa: E402
+from types import SimpleNamespace  # noqa: E402
+
+from digest import weekly  # noqa: E402
+
+TODAY = date(2026, 12, 24)
+
+
+def story(day, topic, title="", source="X", month=12, **extra):
+    return SimpleNamespace(date=datetime(2026, month, day), category=topic, title=title, source=source, snippet="s", **extra)
+
+
 def test_digest_uses_last_full_week():
-    from datetime import date, datetime
-    from types import SimpleNamespace as Story
-    sys.path.insert(0, str(ROOT))
-    from digest import weekly
-    make = lambda day, cat: Story(date=datetime(2026, 12, day), category=cat, source="X", snippet="s")
-    week = weekly([make(22, "Climate"), make(19, "Weather"), make(13, "Weather"), make(12, "Climate"), make(14, "Parks")], date(2026, 12, 24))
+    week = weekly([story(22, "Climate"), story(19, "Weather"), story(13, "Weather"), story(12, "Climate"), story(14, "Parks")], TODAY)
     assert week["label"] == "13 to 19 December 2026" and len(week["stories"]) == 2
     assert weekly([]) is None
+
+
+def test_digest_marked_story_wins():
+    week = weekly([story(19, "Weather"), story(18, "Weather"), story(14, "Climate", "Pick me", top_story="yes")], TODAY)
+    assert week["lead"].title == "Pick me" and week["groups"][0][0] == "Climate"
+
+
+def test_digest_prefers_story_covered_by_most_publishers():
+    week = weekly([story(19, "Weather", "Light rain"), story(18, "Weather", "Cold wave"),
+                   story(15, "Wildlife & Parks", "Tiger census finds record numbers in Bardiya", "A"),
+                   story(14, "Wildlife & Parks", "Record tiger numbers found by Bardiya census", "B")], TODAY)
+    assert week["lead"].category == "Wildlife & Parks"
+
+
+def test_digest_topic_does_not_lead_three_weeks_running():
+    old = [story(1, "Disasters"), story(8, "Disasters")]
+    week = [story(14, "Disasters"), story(15, "Disasters"), story(16, "Disasters"), story(14, "Climate"), story(15, "Climate")]
+    assert weekly(old + week, TODAY)["lead"].category == "Climate"
+    assert weekly(old + week[:4], TODAY)["lead"].category == "Disasters"

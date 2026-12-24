@@ -77,18 +77,28 @@ sources:
       date: "time, .date"
 
   - name: "OnlineKhabar"
-    url: "https://www.onlinekhabar.com/category/environment"
-    note: "Geo-restricted — works from Nepal only"
+    url: "https://english.onlinekhabar.com/tag/environment/feed"
     type: dynamic
     check_frequency_hours: 12
-    env_section: true
-    extractor: css
-    selector: "article, .news-list .item"
+    extractor: rss
+    selector: ""
     fields:
-      title: "h2 a, h3 a"
-      url: "h2 a@href, h3 a@href"
-      snippet: "p, .excerpt"
-      date: "time, .date"
+      title: ""
+      url: ""
+      snippet: ""
+      date: ""
+
+  - name: "OnlineKhabar"
+    url: "https://english.onlinekhabar.com/tag/climate-change/feed"
+    type: dynamic
+    check_frequency_hours: 12
+    extractor: rss
+    selector: ""
+    fields:
+      title: ""
+      url: ""
+      snippet: ""
+      date: ""
 
   - name: "MyRepublica"
     url: "https://myrepublica.nagariknetwork.com/news/environment"

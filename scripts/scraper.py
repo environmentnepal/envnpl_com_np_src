@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """EnvironmentNEPAL — News ingestion engine. Usage: python scripts/scraper.py [--dry]"""
 import hashlib, json, re, sys, time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -21,6 +21,7 @@ LAST_RUN_FILE = SCRIPTS_DIR / ".last_run.json"
 NEWS_DIR = PROJECT_DIR / "content" / "news"
 REVIEW_FILE = PROJECT_DIR / "data" / "review.jsonl"
 KATHMANDU = ZoneInfo("Asia/Kathmandu")
+MAX_AGE = timedelta(days=30)  # topic feeds reach back years
 MIN_DATE = datetime(2026, 1, 1, tzinfo=timezone.utc)
 
 def parse_date(raw_date: str):
@@ -305,6 +306,8 @@ def main(dry_run=False):
             for a in articles:
                 a["_parsed_date"] = parse_date(a.get("date_raw", "")).astimezone(KATHMANDU)
                 a["date"] = a["_parsed_date"].strftime("%Y-%m-%d")
+                if datetime.now(KATHMANDU) - a["_parsed_date"] > MAX_AGE:
+                    print(f"    [OLD {a['date']}] {a['title'][:60]}"); continue
                 d = decide(a["title"], a["snippet"], a["source_name"], a["url"])
                 a["category"], a["tags"] = d.category, d.tags
                 if d.status == "drop":
