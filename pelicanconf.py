@@ -3,6 +3,7 @@ import sys
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from digest import news_only, weekly
+from photos import PHOTOS, banner
 
 AUTHOR = 'environmentnepal'
 SITENAME = 'EnvironmentNEPAL'
@@ -50,6 +51,6 @@ PAGINATED_TEMPLATES = {'archives': 25, 'category': 25, 'tag': 25}
 DIRECT_TEMPLATES = ['index', 'archives', 'digest']
 AUTHOR_SAVE_AS = ''
 
-JINJA_FILTERS = {'news_only': news_only, 'weekly': weekly}
+JINJA_FILTERS = {'news_only': news_only, 'weekly': weekly, 'banner': banner}
 TOPICS = [('Disasters', 'disasters'), ('Weather', 'weather'), ('Climate', 'climate'), ('Wildlife & Parks', 'wildlife-parks'),
           ('Forests & Land', 'forests-land'), ('Water & Energy', 'water-energy'), ('Pollution', 'pollution')]

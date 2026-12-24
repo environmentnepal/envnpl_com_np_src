@@ -90,3 +90,17 @@ def test_digest_topic_does_not_lead_three_weeks_running():
     week = [story(14, "Disasters"), story(15, "Disasters"), story(16, "Disasters"), story(14, "Climate"), story(15, "Climate")]
     assert weekly(old + week, TODAY)["lead"].category == "Climate"
     assert weekly(old + week[:4], TODAY)["lead"].category == "Disasters"
+
+
+def test_banner_follows_topic_and_can_be_chosen():
+    from classify import CATEGORIES as topics
+    from photos import BY_TOPIC, PHOTOS, banner
+    assert set(BY_TOPIC) == set(topics)
+    for names in BY_TOPIC.values():
+        for name in names:
+            assert (ROOT / f"themes/environmentnepal/static/img/{name}.jpg").exists()
+            assert PHOTOS[name]["by"] and PHOTOS[name]["licence"].startswith("CC BY-SA")
+    assert banner(weekly([story(14, "Pollution")], TODAY))["name"] == "kiln"
+    assert banner(weekly([story(14, "Pollution", banner="rara")], TODAY))["name"] == "rara"
+    pair = [banner(weekly([story(d, "Disasters")], TODAY))["name"] for d in (8, 15)]
+    assert len(set(pair)) == 2

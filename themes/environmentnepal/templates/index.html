@@ -3,8 +3,9 @@
 {% block content %}
 {% set news = articles|news_only %}
 {% set week = articles|weekly %}
+{% set photo = week|banner %}
 <section class="hero band">
-    <img src="{{ SITEURL }}/theme/img/phoksundo.jpg" alt="Phoksundo Lake in Dolpo, ringed by dark slopes and a snow-dusted peak" />
+    <img src="{{ SITEURL }}/{{ photo.src }}" alt="{{ photo.alt }}" style="object-position:{{ photo.position }}" />
     <div class="inner">
         <div class="hero-card">
             {% if week %}
@@ -19,7 +20,7 @@
             {% endif %}
         </div>
     </div>
-    <p class="place">Phoksundo Lake, Dolpo</p>
+    <p class="place"><a href="{{ photo.page }}">{{ photo.place }}</a>. Photo: {{ photo.by }}, <a href="{{ photo.licence_url }}">{{ photo.licence }}</a>, {{ photo.change }}</p>
 </section>
 
 <section class="band pad">
@@ -71,9 +72,5 @@
 </section>
 {% endblock %}
 {% block credits %}
-<p class="credits">Photos via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>:
-    <a href="https://commons.wikimedia.org/wiki/File:Phoksundo,_Dolpo,_Nepal.JPG">Phoksundo</a>,
-    <a href="https://commons.wikimedia.org/wiki/File:Rara_Lake.jpg">Rara</a> (Ajay Rana Bhat),
-    <a href="https://commons.wikimedia.org/wiki/File:Chitwan_National_Park.jpg">Chitwan</a> (Binaya marahatha),
-    <a href="https://commons.wikimedia.org/wiki/File:Bardiya_National_Park.jpg">Bardiya</a> (Sanoj-photography)</p>
+<p class="credits">Park photos via Wikimedia Commons: {% for n in ['rara', 'chitwan', 'bardiya'] %}{% set p = PHOTOS[n] %}<a href="{{ p.page }}">{{ p.place }}</a> by {{ p.by }}, <a href="{{ p.licence_url }}">{{ p.licence }}</a>, {{ p.change }}{{ '; ' if not loop.last else '.' }}{% endfor %}</p>
 {% endblock %}
