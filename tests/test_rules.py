@@ -160,3 +160,9 @@ def test_new_top_story_replaces_the_old_one(tmp_path, monkeypatch):
     review.top("New pick")
     marked = {p.stem for p in tmp_path.glob("*.md") if read(p)[0].get("Top_Story")}
     assert marked == {"New pick", "Last week"}
+
+
+def test_headline_search_ignores_odd_spaces_and_quotes():
+    from review import plain
+    assert plain("Minister Gurung seeks") in plain("Home Minister\u00a0Gurung  seeks updates")
+    assert plain("Nepal's \"new\" plan") == plain("Nepal’s “new” plan")

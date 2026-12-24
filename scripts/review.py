@@ -53,6 +53,11 @@ def decide_row(story_id, decision, category=None):
     print(f"{decision}: {row['title']}")
 
 
+def plain(text):
+    """Ignore capitals, curly quotes and odd spaces when looking for a headline."""
+    return " ".join(text.translate(str.maketrans("‘’“”", "''\"\"")).lower().split())
+
+
 def week_of(meta):
     """The Sunday that starts the story's digest week."""
     day = date.fromisoformat(meta["Date"][:10])
@@ -60,7 +65,7 @@ def week_of(meta):
 
 
 def top(text):
-    hits = [p for p in NEWS.glob("*.md") if text.lower() in read(p)[0].get("Title", "").lower()]
+    hits = [p for p in NEWS.glob("*.md") if plain(text) in plain(read(p)[0].get("Title", ""))]
     if len(hits) != 1:
         sys.exit(f"{len(hits)} headlines match. Use a longer part of the headline.")
     meta, body = read(hits[0])
