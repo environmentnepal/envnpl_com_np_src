@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data - EnvironmentNEPAL</title>
+    <meta name="description" content="Environment news from Nepal, collected daily from Nepali and international publishers." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://environmentnepal.com.np/theme/css/style.css?v=6" />
+    <link href="https://environmentnepal.com.np/feeds/all.rss.xml" type="application/rss+xml" rel="alternate" title="EnvironmentNEPAL: all stories" />
+    <!-- Google tag (gtag.js): left out of local previews -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YWRSL3MG9T"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-YWRSL3MG9T');
+    </script>
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header band">
+        <div class="inner">
+            <a href="https://environmentnepal.com.np/" class="site-logo">EnvironmentNEPAL</a>
+            <nav aria-label="Main">
+                <a href="https://environmentnepal.com.np/archives.html">News</a>
+                <a href="https://environmentnepal.com.np/digest.html">Weekly digest</a>
+                <a href="https://environmentnepal.com.np/category/parks.html">Parks</a>
+                <a href="https://environmentnepal.com.np/category/books.html">Books</a>
+                <a href="https://environmentnepal.com.np/pages/data.html">Data</a>
+                <a href="https://environmentnepal.com.np/#rss">RSS</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+<article class="text">
+    <h1>Data</h1>
+    <div class="page-body"><h2>Air quality now</h2>
+<div id="aqi" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px"></div>
+<p id="aqi-note">Loading air quality…</p>
+<script>
+(function () {
+  var cities = ["Kathmandu", "Pokhara", "Bharatpur"];
+  var bands = [[50, "Good", "#1b7a3d"], [100, "Moderate", "#7a5c00"], [150, "Unhealthy for sensitive groups", "#a84300"],
+               [200, "Unhealthy", "#b3203c"], [300, "Very unhealthy", "#6b2a86"], [Infinity, "Hazardous", "#5c0f1f"]];
+  var box = document.getElementById("aqi"), note = document.getElementById("aqi-note");
+  function line(tag, text, css) { var e = document.createElement(tag); e.textContent = text; e.style.cssText = css; return e; }
+  fetch("https://air-quality-api.open-meteo.com/v1/air-quality?latitude=27.7172,28.2096,27.6833&longitude=85.324,83.9856,84.4333&current=us_aqi,pm2_5&timezone=Asia%2FKathmandu")
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (rows) {
+      rows.forEach(function (row, i) {
+        var v = row.current.us_aqi, b = v == null ? null : bands.find(function (x) { return v <= x[0]; });
+        var c = document.createElement("div"); c.style.cssText = "padding:16px;background:#e4eeec";
+        c.append(line("strong", cities[i], "display:block"),
+                 line("span", v == null ? "–" : Math.round(v), "display:block;font-size:44px;font-weight:700;line-height:1.1;color:" + (b ? b[2] : "#51625f")),
+                 line("span", b ? b[1] : "No reading", "display:block"));
+        box.append(c);
+      });
+      note.textContent = "US air quality index, modelled estimate for " + rows[0].current.time.replace("T", " ") + " Nepal time. Source: Open-Meteo, using Copernicus CAMS data.";
+    })
+    .catch(function () { note.textContent = "Air quality is not available right now. Try the monitoring links below."; });
+})();
+</script>
+
+<h2>Air quality</h2>
+<ul>
+<li><a href="https://pollution.gov.np/portal/" rel="noopener" target="_blank">Government air quality monitoring</a>: Readings from official monitoring stations. Department of Environment.</li>
+<li><a href="https://aqicn.org/map/nepal/" rel="noopener" target="_blank">AQICN Nepal map</a>: Live air quality index map. World Air Quality Index project.</li>
+<li><a href="https://explore.openaq.org/" rel="noopener" target="_blank">OpenAQ Explorer</a>: Open air quality measurements to view and download. OpenAQ.</li>
+</ul>
+<h2>Floods and rain</h2>
+<ul>
+<li><a href="https://dhm.gov.np/hydrology/floodMonitoring" rel="noopener" target="_blank">Flood monitoring</a>: River and rainfall status against warning levels. Department of Hydrology and Meteorology.</li>
+<li><a href="https://www.dhm.gov.np/hydrology/river-watch" rel="noopener" target="_blank">River Watch</a>: River levels by station. Department of Hydrology and Meteorology.</li>
+<li><a href="https://www.dhm.gov.np/hydrology/rainfall-watch-map" rel="noopener" target="_blank">Rainfall Watch map</a>: Rainfall by station. Department of Hydrology and Meteorology.</li>
+<li><a href="https://global-flood.emergency.copernicus.eu/" rel="noopener" target="_blank">Global flood monitoring</a>: Satellite flood maps and forecasts. Copernicus, European Union.</li>
+</ul>
+<h2>Disasters</h2>
+<ul>
+<li><a href="https://bipadportal.gov.np/" rel="noopener" target="_blank">BIPAD portal</a>: Disaster incidents, alerts and losses. Government of Nepal.</li>
+<li><a href="https://ndrrma.gov.np/" rel="noopener" target="_blank">NDRRMA</a>: The national disaster risk reduction and management authority.</li>
+</ul>
+<h2>Fires and forests</h2>
+<ul>
+<li><a href="https://firms.modaps.eosdis.nasa.gov/map/" rel="noopener" target="_blank">FIRMS fire map</a>: Active fires seen by satellite. NASA.</li>
+<li><a href="https://globalnaturewatch.org/dashboards/country/NPL/" rel="noopener" target="_blank">Nepal forest loss</a>: Tree cover and deforestation. Global Nature Watch.</li>
+<li><a href="https://dof.gov.np/" rel="noopener" target="_blank">Department of Forests</a>: Official forest information. Government of Nepal.</li>
+</ul>
+<h2>Glaciers and mountains</h2>
+<ul>
+<li><a href="https://rds.icimod.org/" rel="noopener" target="_blank">Regional Database System</a>: Datasets for the Hindu Kush Himalaya. ICIMOD.</li>
+<li><a href="https://nepal.un.org/en/94752-inventory-glacial-lakes-and-identification-potentially-dangerous-glacial-lakes-nepal-tar" rel="noopener" target="_blank">Glacial lake inventory, 2020</a>: Potentially dangerous lakes in Nepal, China and India. ICIMOD and UNDP.</li>
+<li><a href="https://essd.copernicus.org/articles/18/5143/2026/" rel="noopener" target="_blank">Glacial Lake Observatory, 2017–2024</a>: Yearly lake dataset for Nepal and shared catchments. Earth System Science Data.</li>
+</ul>
+<h2>Parks and wildlife</h2>
+<ul>
+<li><a href="https://dnpwc.gov.np/" rel="noopener" target="_blank">Department of National Parks and Wildlife Conservation</a>: Protected areas and species reports. Government of Nepal.</li>
+<li><a href="https://www.protectedplanet.net/country/NPL" rel="noopener" target="_blank">Protected Planet: Nepal</a>: Protected area coverage. UNEP-WCMC and IUCN.</li>
+</ul>
+<h2>Open data</h2>
+<ul>
+<li><a href="https://opendatanepal.com/" rel="noopener" target="_blank">Open Data Nepal</a>: Free public datasets on Nepal.</li>
+<li><a href="https://nsonepal.gov.np/" rel="noopener" target="_blank">National Statistics Office</a>: Official statistics. Government of Nepal.</li>
+</ul></div>
+</article>
+    </main>
+
+    <footer class="site-footer band">
+        <div class="inner">
+            <p>We collect headlines automatically and link every one to its publisher. We never republish full articles.</p>
+            <nav aria-label="Footer">
+                <a href="https://environmentnepal.com.np/pages/about-us.html">About us</a>
+                <a href="https://environmentnepal.com.np/pages/contact.html">Contact</a>
+                <a href="https://environmentnepal.com.np/pages/privacy.html">Privacy</a>
+                <a href="https://environmentnepal.com.np/pages/dmca.html">DMCA</a>
+                <a href="https://environmentnepal.com.np/pages/advertise.html">Advertise</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
