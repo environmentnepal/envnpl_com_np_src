@@ -1,6 +1,6 @@
 ---
 Title: Nepal launches vaccination drive for children in flood-affected areas
-Date: 2026-12-19 00:00
+Date: 2026-12-17 11:45
 Category: Disasters
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/69689/

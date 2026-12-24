@@ -1,6 +1,6 @@
 ---
 Title: Wild elephants trample 60-year-old woman to death in Kanchanpur
-Date: 2026-11-13 00:00
+Date: 2026-11-11 11:45
 Category: Wildlife & Parks
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/68661/

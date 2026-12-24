@@ -1,6 +1,6 @@
 ---
 Title: COP31 concludes without agreement
-Date: 2026-11-25 00:00
+Date: 2026-11-23 11:45
 Category: Climate
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/69018/

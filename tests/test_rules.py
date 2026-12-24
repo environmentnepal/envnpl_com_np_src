@@ -123,3 +123,10 @@ def test_daily_checks(tmp_path):
     for text, ok in [(good, True), (good + "\nWhole article", False), (good.replace("Climate", "climate"), False), (good.replace("https://x.org/a", ""), False)]:
         f.write_text(text)
         assert (problem(f) is None) == ok
+
+
+@pytest.mark.parametrize("raw,want", [("December 24, 2026", "2026-12-24"), ("Oct. 17, 2026, 4:55 a.m.", "2026-10-17"),
+                                      ("2026-11-25T18:36:31+05:45", "2026-11-25"), ("Thu, 24 Dec 2026 11:22:33 +0000", "2026-12-24")])
+def test_dates(raw, want):
+    from scraper import parse_date
+    assert parse_date(raw).strftime("%Y-%m-%d") == want

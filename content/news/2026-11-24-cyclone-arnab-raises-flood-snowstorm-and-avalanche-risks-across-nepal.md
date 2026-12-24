@@ -1,6 +1,6 @@
 ---
 Title: Cyclone Arnab raises flood, snowstorm and avalanche risks across Nepal
-Date: 2026-11-24 07:01
+Date: 2026-10-29 16:15
 Category: Disasters
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/cyclone-arnab-raises-flood-snowstorm-and-avalanche-risks-across-nepal

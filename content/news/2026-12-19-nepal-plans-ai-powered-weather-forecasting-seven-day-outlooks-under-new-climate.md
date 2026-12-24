@@ -1,6 +1,6 @@
 ---
 Title: Nepal plans AI-powered weather forecasting, seven-day outlooks under new climate roadmap
-Date: 2026-12-19 08:13
+Date: 2026-12-04 22:36
 Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/dhm-white-paper-prioritises-seven-day-forecasts-ai-based-weather-prediction

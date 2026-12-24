@@ -1,6 +1,6 @@
 ---
 Title: Nepal prepares COP31 position paper, seeks climate finance and mountain risk support
-Date: 2026-11-13 00:14
+Date: 2026-10-22 21:56
 Category: Climate
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/nepal-prepares-cop31-position-paper-seeks-climate-finance-and-mountain-risk-support

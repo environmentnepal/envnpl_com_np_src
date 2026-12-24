@@ -1,6 +1,6 @@
 ---
 Title: Joint proposal floated by Nepal, Bhutan and Kyrgyzstan in COP-31 addressed in cover decision
-Date: 2026-11-19 00:00
+Date: 2026-11-17 11:45
 Category: Climate
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/68809/

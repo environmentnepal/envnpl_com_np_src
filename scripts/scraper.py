@@ -45,6 +45,13 @@ def parse_date(raw_date: str):
         return dt
     except Exception:
         pass
+    # In words, e.g. "December 24, 2026" or "Oct. 17, 2026, 4:55 a.m."
+    m = re.search(r"([A-Z][a-z]{2})[a-z]*\.? (\d{1,2}), (\d{4})", raw)
+    if m:
+        try:
+            return datetime.strptime(" ".join(m.groups()), "%b %d %Y").replace(hour=6, tzinfo=timezone.utc)
+        except ValueError:
+            pass
     # Fallback: extract YYYY-MM or YYYY (also matches paths like /2026/07/26/)
     m = re.search(r"(\d{4})[-/](\d{1,2})(?:[-/](\d{1,2}))?", raw)
     if m:
@@ -182,7 +189,7 @@ def scrape_links(source):
         if href.startswith("/"): href = urljoin(base or url, href)
         elif not href.startswith("http"): href = urljoin(url, href)
         dm = re.search(r"/(\d{4})/(\d{2})/(\d{2})/", href)
-        ds = f"{dm.group(1)}-{dm.group(2)}-{dm.group(3)}" if dm else datetime.now().strftime("%Y-%m-%d")
+        ds = f"{dm.group(1)}-{dm.group(2)}-{dm.group(3)}" if dm else ""
         # Image: walk up parents looking for an <img> in the card/container
         img = ""
         node = link
@@ -234,23 +241,27 @@ def scrape_nepalitimes_api(source):
     print(f"    Found {len(articles)} articles")
     return articles
 
-def _fetch_meta_description(url):
-    """Fallback summary: pull og:description / meta description from the article page."""
+def read_page(url):
+    """(description, date text) from the article page; empty strings when missing."""
     try:
         resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=15)
         if resp.status_code != 200:
-            return ""
-        soup = BeautifulSoup(resp.text, "html.parser")
-        for attr, val in (("property", "og:description"), ("name", "description"),
-                          ("name", "twitter:description")):
-            tag = soup.find("meta", attrs={attr: val})
-            if tag and tag.get("content"):
-                txt = re.sub(r"\s+", " ", tag["content"]).strip()
-                if len(txt) > 20:
-                    return txt
-    except Exception as e:
-        print(f"    [META-ERR] {e}")
-    return ""
+            return "", ""
+    except requests.RequestException as e:
+        print(f"    [PAGE-ERR] {e}")
+        return "", ""
+    soup = BeautifulSoup(resp.text, "html.parser")
+    def meta(*names):
+        for name in names:
+            tag = soup.find("meta", attrs={"property": name}) or soup.find("meta", attrs={"name": name}) or soup.find("meta", attrs={"itemprop": name})
+            if tag and tag.get("content", "").strip():
+                return re.sub(r"\s+", " ", tag["content"]).strip()
+        return ""
+    date = meta("article:published_time", "datePublished")
+    if not date:
+        m = re.search(r"Published:\s*(?:</?\w+[^>]*>\s*)*([A-Z][a-z]+\.? \d{1,2}, \d{4})", resp.text)
+        date = m.group(1) if m else ""
+    return meta("og:description", "description", "twitter:description"), date
 
 
 def create_markdown(article):
@@ -262,7 +273,7 @@ def create_markdown(article):
     # Some feeds ship an empty description or just repeat the headline; fall back
     # to the page description, else show the headline alone.
     if len(snippet) < 40:
-        snippet = clean_snippet(_fetch_meta_description(article["url"]), article["title"]) or snippet
+        snippet = clean_snippet(article.get("page_description") or read_page(article["url"])[0], article["title"]) or snippet
     tag_line = f"Tags: {', '.join(article['tags'])}\n" if article.get("tags") else ""
     fm = f"---\nTitle: {article['title']}\nDate: {ds}\nCategory: {article['category']}\n{tag_line}Source: {article['source_name']}\nSource_URL: {article['url']}\nSlug: {slug}\n{img_line}Snippet: {snippet}\nSummary: {snippet}\n---\n"
     # Summary-only storage: never write the full article body.
@@ -307,14 +318,21 @@ def main(dry_run=False):
             for a in articles:
                 a["_parsed_date"] = parse_date(a.get("date_raw", "")).astimezone(KATHMANDU)
                 a["date"] = a["_parsed_date"].strftime("%Y-%m-%d")
-                if datetime.now(KATHMANDU) - a["_parsed_date"] > MAX_AGE:
-                    print(f"    [OLD {a['date']}] {a['title'][:60]}"); continue
                 d = decide(a["title"], a["snippet"], a["source_name"], a["url"])
                 a["category"], a["tags"] = d.category, d.tags
                 if d.status == "drop":
                     print(f"    [SKIP: {d.reason}] {a['title'][:60]}"); continue
                 dup, reason = dedup.is_duplicate(a)
                 if dup: print(f"    [DUP-{reason}] {a['title'][:60]}"); continue
+                if not a.get("date_raw"):  # the list showed no date: ask the article itself, never assume today
+                    time.sleep(REQUEST_DELAY)
+                    a["page_description"], a["date_raw"] = read_page(a["url"])
+                    if not a["date_raw"]:
+                        print(f"    [SKIP: no date found] {a['title'][:60]}"); continue
+                    a["_parsed_date"] = parse_date(a["date_raw"]).astimezone(KATHMANDU)
+                    a["date"] = a["_parsed_date"].strftime("%Y-%m-%d")
+                if datetime.now(KATHMANDU) - a["_parsed_date"] > MAX_AGE:
+                    print(f"    [OLD {a['date']}] {a['title'][:60]}"); continue
                 if d.status == "review":
                     print(f"    [REVIEW: {d.reason}] {a['title'][:60]}")
                     if not dry_run: queue_for_review(a, d.reason)

@@ -1,6 +1,6 @@
 ---
 Title: Climate change is shared challenge: Foreign Minister Khanal
-Date: 2026-11-14 00:00
+Date: 2026-11-12 11:45
 Category: Climate
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/68700/

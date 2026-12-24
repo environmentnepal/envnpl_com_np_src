@@ -10,7 +10,7 @@ From the top folder of this project, run exactly this:
 .venv/bin/python scripts/daily.py --push
 ```
 
-It gets the latest version, collects news, sorts it, checks it, test-builds the site, commits and publishes. It can take several minutes.
+It gets the latest version, collects news, sorts it, checks it, test-builds the site, commits and publishes. It usually takes two to three minutes; allow it 15 minutes before giving up.
 
 - **Last line starts with `DONE`:** send the owner the whole REPORT.
 - **Last line starts with `STOPPED`:** send the owner that message. Nothing was published. Do not try to repair it yourself. You may run the same command once more, 30 minutes later.

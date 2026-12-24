@@ -1,6 +1,6 @@
 ---
 Title: Flash flood hits Nepal’s  Gorkha district
-Date: 2026-10-12 00:00
+Date: 2026-10-11 11:45
 Category: Disasters
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/67815/

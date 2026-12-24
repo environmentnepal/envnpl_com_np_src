@@ -1,6 +1,6 @@
 ---
 Title: Nepal pledges community-led climate adaptation at COP31
-Date: 2026-11-26 19:07
+Date: 2026-11-12 17:58
 Category: Climate
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/nepal-pledges-community-led-climate-adaptation-at-cop31
