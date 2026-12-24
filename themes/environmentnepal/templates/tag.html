@@ -1,11 +1,24 @@
 {% extends "base.html" %}
 {% import "_parts.html" as ui with context %}
-{% block title %}{{ tag }} - {{ SITENAME }}{% endblock %}
+{% block title %}{{ COLLECTION[tag.name].title if tag.name in COLLECTION else tag }}: Nepal environment news - {{ SITENAME }}{% endblock %}
+{% block description %}{% if tag.name in COLLECTION %}{{ COLLECTION[tag.name].intro }} {{ articles|length }} stories from Nepali and international publishers.{% else %}Environment news about {{ tag }}, Nepal, from Nepali and international publishers.{% endif %}{% endblock %}
+{% block robots %}{% if tag.name in COLLECTION and COLLECTION[tag.name].match and articles_page.number > 1 %}<meta name="robots" content="noindex, follow" />{% endif %}{% endblock %}
 {% block content %}
+{% set c = COLLECTION.get(tag.name) %}
 <section class="band pad"><div class="inner">
     <h1>{{ tag }}</h1>
+    {% if c and c.match %}
+    <p class="intro">{{ c.intro }}</p>
+    <p class="meta">{{ articles|length }} stories.{% if not c.until %} New ones are added as they come in.{% endif %} <a href="{{ SITEURL }}/feeds/tag-{{ tag.slug }}.rss.xml">Follow by RSS</a></p>
+    {% set first, rest = arrange(articles, c) %}
+    {% if first %}<div class="start"><h2>Start here</h2>{% for a in first %}{{ ui.story(a, false) }}{% endfor %}</div>{% endif %}
+    {% for month in rest|groupby('month_key')|reverse %}
+    <div class="digest-group"><h2>{{ month.list[0].date.strftime('%B %Y') }}</h2><div>{% for a in month.list %}{{ ui.story(a, false) }}{% endfor %}</div></div>
+    {% endfor %}
+    {% else %}
     <p>{{ articles|length }} {{ 'story' if articles|length == 1 else 'stories' }}, newest first.</p>
     {% for a in articles_page.object_list %}{{ ui.story(a) }}{% endfor %}
     {{ ui.pager(articles_page, articles_paginator, articles_previous_page, articles_next_page) }}
+    {% endif %}
 </div></section>
 {% endblock %}

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% import "_parts.html" as ui with context %}
-{% block title %}All news - {{ SITENAME }}{% endblock %}
+{% block title %}All environment news from Nepal{% if articles_page.number > 1 %}, page {{ articles_page.number }}{% endif %} - {{ SITENAME }}{% endblock %}
 {% block content %}
 <section class="band pad"><div class="inner">
     <h1>All news</h1>

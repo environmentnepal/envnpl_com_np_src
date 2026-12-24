@@ -75,7 +75,7 @@ def test_digest_uses_last_full_week():
 
 def test_digest_marked_story_wins():
     week = weekly([story(19, "Weather"), story(18, "Weather"), story(14, "Climate", "Pick me", top_story="yes")], TODAY)
-    assert week["lead"].title == "Pick me" and week["groups"][0][0] == "Climate"
+    assert week["lead"].title == "Pick me" and [t for t, _ in week["groups"]] == ["Weather"]
 
 
 def test_digest_prefers_story_covered_by_most_publishers():
@@ -130,3 +130,15 @@ def test_daily_checks(tmp_path):
 def test_dates(raw, want):
     from scraper import parse_date
     assert parse_date(raw).strftime("%Y-%m-%d") == want
+
+
+def test_collections():
+    from packages import BY_NAME, arrange, belongs
+    monsoon, cop = BY_NAME["Monsoon 2026"], BY_NAME["COP31 and climate justice"]
+    good = story(27, "Disasters", "Monsoon Causes Floods and Landslides Across Nepal, Resulting in 21 Deaths", month=9)
+    assert belongs(good, monsoon)
+    assert not belongs(story(3, "Weather", "Heavy rain likely in six provinces as monsoon persists in Nepal", month=9), monsoon)
+    assert not belongs(story(3, "Weather", "Monsoon returns", month=12), monsoon)
+    assert belongs(story(23, "Climate", "COP31 concludes without agreement", month=11), cop)
+    first, rest = arrange([good, story(28, "Disasters", "10 dead, 1 missing in Baglung landslide", month=9)], monsoon)
+    assert first == [good] and len(rest) == 1

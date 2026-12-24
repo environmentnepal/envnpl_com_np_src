@@ -1,5 +1,8 @@
 {% extends "base.html" %}
 {% block title %}{{ article.title|striptags }} - {{ SITENAME }}{% endblock %}
+{% block description %}{% if article.snippet %}{{ article.snippet|striptags|e }}{% elif article.summary and not article.source_url %}{{ article.summary|striptags|trim|truncate(200)|e }}{% else %}{{ article.title|striptags|e }}{% endif %}{% endblock %}
+{% block image %}{% if article.image and article.category == 'Parks' %}{{ article.image }}{% else %}{{ SITEURL }}/theme/img/phoksundo.jpg{% endif %}{% endblock %}
+{% block robots %}{% if article|headline_only %}<meta name="robots" content="noindex, follow" />{% endif %}{% endblock %}
 {% block content %}
 {% set own = article.category in ['Books', 'Parks'] or not article.source_url %}
 <article class="text">

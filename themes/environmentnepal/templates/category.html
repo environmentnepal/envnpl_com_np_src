@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% import "_parts.html" as ui with context %}
-{% block title %}{{ category|e }} - {{ SITENAME }}{% endblock %}
+{% block title %}{% if category == 'Parks' %}National parks of Nepal{% elif category == 'Books' %}Books on Nepal’s environment{% else %}{{ category|e }} news from Nepal{% endif %}{% if articles_page and articles_page.number > 1 %}, page {{ articles_page.number }}{% endif %} - {{ SITENAME }}{% endblock %}
+{% block description %}{% if category == 'Parks' %}Guides to Nepal’s twelve national parks: wildlife, best season, entry fees and how to get there.{% elif category == 'Books' %}Books about Nepal’s environment, nature and conservation, reviewed by EnvironmentNEPAL.{% else %}Latest {{ category|lower|e }} news from Nepal, collected daily from Nepali and international publishers.{% endif %}{% endblock %}
 {% block content %}
 <section class="band pad"><div class="inner">
     {% if category == 'Parks' %}

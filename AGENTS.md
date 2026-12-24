@@ -56,7 +56,7 @@ Finish or stop the job as above, then tell the owner: which story or source, wha
 
 ## What happens by itself
 
-The weekly digest, its headline, the banner photo, topic pages and RSS feeds are made when the site builds. GitHub also rebuilds the site when each new week starts, so the digest changes even if there is no news.
+Collections (stories on one subject, set up in `packages.py`), the sitemap, the weekly digest, its headline, the banner photo, topic pages and RSS feeds are made when the site builds. GitHub also rebuilds the site when each new week starts, so the digest changes even if there is no news.
 
 ## First-time setup
 

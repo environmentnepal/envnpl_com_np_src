@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Collections: Nepal environment stories by subject - {{ SITENAME }}{% endblock %}
+{% block description %}Stories on one subject in one place: {% for c in COLLECTIONS %}{{ c.title }}{{ ', ' if not loop.last else '.' }}{% endfor %}{% endblock %}
+{% block content %}
+<section class="band pad"><div class="inner">
+    <h1>Collections</h1>
+    <p>Old and new stories on one subject, gathered on one page. New stories are added as they come in.</p>
+    <ul class="packs">
+        {% for c in COLLECTIONS %}{% for tag, tagged in tags if tag.name == c.name %}
+        <li><h2><a href="{{ SITEURL }}/{{ tag.url }}">{{ c.title }}</a></h2><p>{{ c.intro }}</p><p class="meta">{{ tagged|length }} stories</p></li>
+        {% endfor %}{% endfor %}
+    </ul>
+</div></section>
+{% endblock %}

@@ -1,14 +1,26 @@
+{% macro unused() %}{% block title %}{{ SITENAME }}: environment news from Nepal{% endblock %}{% block description %}Environment news from Nepal, collected daily from Nepali and international publishers: disasters, weather, climate, wildlife, forests, water and pollution.{% endblock %}{% block image %}{{ SITEURL }}/theme/img/phoksundo.jpg{% endblock %}{% endmacro %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{% block title %}{{ SITENAME }}{% endblock %}</title>
-    <meta name="description" content="{% block description %}Environment news from Nepal, collected daily from Nepali and international publishers.{% endblock %}" />
+    {% set here = SITEURL ~ '/' ~ ('' if output_file == 'index.html' else output_file) %}
+    <title>{{ self.title() }}</title>
+    <meta name="description" content="{{ self.description()|trim }}" />
+    {% block robots %}{% endblock %}
+    <link rel="canonical" href="{{ here }}" />
+    <meta property="og:site_name" content="{{ SITENAME }}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{ self.title() }}" />
+    <meta property="og:description" content="{{ self.description()|trim }}" />
+    <meta property="og:url" content="{{ here }}" />
+    <meta property="og:image" content="{{ self.image()|trim }}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="{{ SITEURL }}/theme/img/icon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css?v=6" />
+    <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css?v=7" />
     <link href="{{ SITEURL }}/{{ FEED_ALL_RSS }}" type="application/rss+xml" rel="alternate" title="{{ SITENAME }}: all stories" />
     {% if SITEURL %}
     <!-- Google tag (gtag.js): left out of local previews -->
@@ -30,6 +42,7 @@
             <nav aria-label="Main">
                 <a href="{{ SITEURL }}/archives.html">News</a>
                 <a href="{{ SITEURL }}/digest.html">Weekly digest</a>
+                <a href="{{ SITEURL }}/collections.html">Collections</a>
                 <a href="{{ SITEURL }}/category/parks.html">Parks</a>
                 <a href="{{ SITEURL }}/category/books.html">Books</a>
                 <a href="{{ SITEURL }}/pages/data.html">Data</a>

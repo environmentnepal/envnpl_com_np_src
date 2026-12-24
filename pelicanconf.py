@@ -2,6 +2,8 @@ import os
 import sys
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+import packages
+import seo
 from digest import news_only, weekly
 from photos import PHOTOS, banner
 
@@ -48,9 +50,12 @@ NEWEST_FIRST_ARCHIVES = True
 
 DEFAULT_PAGINATION = 25
 PAGINATED_TEMPLATES = {'archives': 25, 'category': 25, 'tag': 25}
-DIRECT_TEMPLATES = ['index', 'archives', 'digest']
+DIRECT_TEMPLATES = ['index', 'archives', 'digest', 'collections', '404']
 AUTHOR_SAVE_AS = ''
 
-JINJA_FILTERS = {'news_only': news_only, 'weekly': weekly, 'banner': banner}
+JINJA_FILTERS = {'news_only': news_only, 'weekly': weekly, 'banner': banner, 'headline_only': seo.headline_only}
+JINJA_GLOBALS = {'COLLECTIONS': packages.COLLECTIONS, 'COLLECTION': packages.BY_NAME, 'arrange': packages.arrange, 'PHOTO': PHOTOS}
+PLUGINS = [packages, seo]
+TAG_FEED_RSS = 'feeds/tag-{slug}.rss.xml'
 TOPICS = [('Disasters', 'disasters'), ('Weather', 'weather'), ('Climate', 'climate'), ('Wildlife & Parks', 'wildlife-parks'),
           ('Forests & Land', 'forests-land'), ('Water & Energy', 'water-energy'), ('Pollution', 'pollution')]

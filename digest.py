@@ -75,5 +75,5 @@ def weekly(articles, today=None):
     order = sorted(topics, key=lambda t: t[0] != str(lead.category))  # the lead's topic comes first
     return dict(start=start, label=f"{first} to {end.day} {end:%B %Y}", lead=lead, stories=week, topics=topics,
                 also=[a for a in week if a is not lead and a.category != lead.category][:2],
-                groups=[(t, sorted((a for a in week if str(a.category) == t), key=lambda a: a is not lead)) for t, _ in order],
+                groups=[(t, rest) for t, _ in order if (rest := [a for a in week if str(a.category) == t and a is not lead])],
                 publishers=len({a.source for a in week}))

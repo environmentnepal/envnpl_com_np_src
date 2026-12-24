@@ -1,16 +1,17 @@
 {% extends "base.html" %}
 {% import "_parts.html" as ui with context %}
 {% set week = articles|weekly %}
-{% block title %}Weekly digest - {{ SITENAME }}{% endblock %}
+{% block title %}Weekly digest{% if week %}, {{ week.label }}{% endif %} - {{ SITENAME }}{% endblock %}
+{% block description %}{% if week %}The week in Nepal’s environment, {{ week.label }}: {{ week.lead.title|striptags|e }}{% for a in week.also %}; {{ a.title|striptags|e }}{% endfor %}.{% endif %}{% endblock %}
 {% block content %}
 {% set week = articles|weekly %}
 {% if week %}
 <section class="band pad lake">
     <div class="inner split digest-top">
         <div class="wide">
-            <p class="kicker">Weekly digest, {{ week.label }}</p>
-            <h1>{{ week.lead.title }}</h1>
-            <p>{{ week.stories|length }} Nepal {{ 'story' if week.stories|length == 1 else 'stories' }} from {{ week.publishers }} {{ 'publisher' if week.publishers == 1 else 'publishers' }}. Each headline opens the original article.</p>
+            <p class="kicker">Weekly digest</p>
+            <h1>Nepal’s environment, {{ week.label }}</h1>
+            <p>{{ week.stories|length }} {{ 'story' if week.stories|length == 1 else 'stories' }} from {{ week.publishers }} {{ 'publisher' if week.publishers == 1 else 'publishers' }}, grouped by topic. Each headline opens the original article.</p>
         </div>
         <dl class="bars">
             {% for name, n in week.topics %}<div><dt>{{ name|e }}</dt><dd><i style="width:{{ (100 * n / week.topics[0][1])|round|int }}%"></i><b>{{ n }}</b></dd></div>
@@ -19,6 +20,12 @@
     </div>
 </section>
 <section class="band pad"><div class="inner">
+    <div class="top-story">
+        <p class="kicker">Top story</p>
+        <h2>{{ ui.link(week.lead) }}</h2>
+        {% if week.lead.snippet %}<p>{{ week.lead.snippet }}</p>{% endif %}
+        {{ ui.meta(week.lead) }}
+    </div>
     {% for name, stories in week.groups %}
     <div class="digest-group"><h2>{{ name|e }}</h2><div>{% for a in stories %}{{ ui.story(a, false) }}{% endfor %}</div></div>
     {% endfor %}

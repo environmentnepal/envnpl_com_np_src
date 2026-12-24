@@ -1,5 +1,7 @@
 {% extends "base.html" %}
 {% import "_parts.html" as ui with context %}
+{% block title %}{{ SITENAME }}: environment news from Nepal{% endblock %}
+{% block image %}{{ SITEURL }}/{{ (articles|weekly|banner).src }}{% endblock %}
 {% block content %}
 {% set news = articles|news_only %}
 {% set week = articles|weekly %}
@@ -44,6 +46,18 @@
     </div>
 </section>
 
+<section class="band pad">
+    <div class="inner">
+        <h2>Collections</h2>
+        <p>Old and new stories on one subject, gathered on one page.</p>
+        <ul class="packs">
+            {% for c in COLLECTIONS if c.name != 'Bhote Koshi flood' %}{% for tag, tagged in tags if tag.name == c.name %}
+            <li><h3><a href="{{ SITEURL }}/{{ tag.url }}">{{ c.title }}</a></h3><p>{{ c.intro }}</p><p class="meta">{{ tagged|length }} stories</p></li>
+            {% endfor %}{% endfor %}
+        </ul>
+    </div>
+</section>
+
 <section class="band pad mist">
     <div class="inner">
         <h2>Nepal’s national parks</h2>
@@ -70,6 +84,9 @@
         </ul>
     </div>
 </section>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebSite", "name": "{{ SITENAME }}", "url": "{{ SITEURL }}/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "{{ SITENAME }}", "url": "{{ SITEURL }}/", "email": "info@environmentnepal.com.np"}}
+</script>
 {% endblock %}
 {% block credits %}
 <p class="credits">Park photos via Wikimedia Commons: {% for n in ['rara', 'chitwan', 'bardiya'] %}{% set p = PHOTOS[n] %}<a href="{{ p.page }}">{{ p.place }}</a> by {{ p.by }}, <a href="{{ p.licence_url }}">{{ p.licence }}</a>, {{ p.change }}{{ '; ' if not loop.last else '.' }}{% endfor %}</p>
