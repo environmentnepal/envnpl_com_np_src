@@ -149,3 +149,14 @@ def test_report_names_current_and_next_digest():
     lines = "\n".join(digest_report(date(2026, 12, 24)))
     assert "13 to 19 December 2026" in lines and "Flood Victims' Resettlement" in lines
     assert "Next digest" in lines
+
+
+def test_new_top_story_replaces_the_old_one(tmp_path, monkeypatch):
+    import review
+    from news_files import read, write
+    for name, day in (("Old pick", "2026-12-20"), ("New pick", "2026-12-26"), ("Last week", "2026-12-19")):
+        write(tmp_path / f"{name}.md", {"Title": name, "Date": f"{day} 08:00", "Top_Story": "yes"}, "")
+    monkeypatch.setattr(review, "NEWS", tmp_path)
+    review.top("New pick")
+    marked = {p.stem for p in tmp_path.glob("*.md") if read(p)[0].get("Top_Story")}
+    assert marked == {"New pick", "Last week"}

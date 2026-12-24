@@ -9,6 +9,7 @@
 import hashlib
 import json
 import sys
+from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -52,11 +53,24 @@ def decide_row(story_id, decision, category=None):
     print(f"{decision}: {row['title']}")
 
 
+def week_of(meta):
+    """The Sunday that starts the story's digest week."""
+    day = date.fromisoformat(meta["Date"][:10])
+    return day - timedelta(days=(day.weekday() + 1) % 7)
+
+
 def top(text):
     hits = [p for p in NEWS.glob("*.md") if text.lower() in read(p)[0].get("Title", "").lower()]
     if len(hits) != 1:
         sys.exit(f"{len(hits)} headlines match. Use a longer part of the headline.")
     meta, body = read(hits[0])
+    week = week_of(meta)
+    for path in NEWS.glob("*.md"):  # a new choice replaces the old one for that week
+        other, text_of = read(path)
+        if path != hits[0] and other.get("Top_Story") and week_of(other) == week:
+            del other["Top_Story"]
+            write(path, other, text_of)
+            print(f"No longer the top story: {other['Title']}")
     meta["Top_Story"] = "yes"
     write(hits[0], meta, body)
     print(f"Top story of its week: {meta['Title']}")
