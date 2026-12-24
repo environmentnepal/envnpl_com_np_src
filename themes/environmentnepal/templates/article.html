@@ -1,39 +1,20 @@
 {% extends "base.html" %}
-{% block title %}{{ article.title|striptags }}{% endblock %}
+{% block title %}{{ article.title|striptags }} - {{ SITENAME }}{% endblock %}
 {% block content %}
-<article class="summary-article">
-    <header class="article-header">
-        <p class="meta">{{ article.category|capitalize }} | {{ article.date|strftime('%d %B %Y') }}</p>
-        <h1>{{ article.title }}</h1>
-        <p class="article-source">
-            Source: <strong>{{ article.source|default('EnvironmentNEPAL') }}</strong>
-        </p>
-    </header>
-
-    {% if article.image %}
-    <div class="article-image">
-        <img src="{{ article.image }}" alt="{{ article.title|striptags }}" />
-        {% if article.image_credit %}
-        <p class="image-credit">Image: {{ article.image_credit }}</p>
-        {% endif %}
-    </div>
+{% set own = article.category in ['Books', 'Parks'] or not article.source_url %}
+<article class="text">
+    <p class="topic"><a href="{{ SITEURL }}/{{ article.category.url }}">{{ article.category|e }}</a></p>
+    {% if article.category not in ['Books', 'Parks'] %}<h1>{{ article.title }}</h1>
+    <p class="meta">{{ article.source|default(SITENAME) }}, {{ article.date.day }} {{ article.date.strftime('%B %Y') }}</p>{% endif %}
+    {% if article.image and own %}
+    <figure><img src="{{ article.image }}" alt="{{ article.title|striptags|e }}" />
+    {% if article.image_credit %}<figcaption class="meta">Photo: {{ article.image_credit }}</figcaption>{% endif %}</figure>
     {% endif %}
-
-    {% if article.summary %}
-    <div class="article-body">
-        <p>{{ article.summary }}</p>
-    </div>
-    {% endif %}
-
-    {% if article.source_url and article.category not in ['Books', 'Parks'] %}
-    <p class="read-more">
-        <a href="{{ article.source_url }}" target="_blank" rel="noopener nofollow">Read full article at {{ article.source }} &rarr;</a>
-    </p>
-    <p class="feed-note">Summary only &mdash; EnvironmentNEPAL does not republish full articles.</p>
-    {% endif %}
-
-    {% if article.category == 'Books' %}
-    <p class="read-more">Review by EnvironmentNEPAL</p>
+    {% if own %}<div class="page-body">{{ article.content }}</div>
+    {% else %}
+    {% if article.snippet %}<p>{{ article.snippet }}</p>{% endif %}
+    <p><a class="button" href="{{ article.source_url|e }}" rel="noopener nofollow">Read it at {{ article.source }}</a></p>
+    <p class="meta">This is a summary. {{ SITENAME }} does not republish full articles.</p>
     {% endif %}
 </article>
 {% endblock %}

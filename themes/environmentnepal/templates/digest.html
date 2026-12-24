@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% import "_parts.html" as ui with context %}
+{% set week = articles|weekly %}
+{% block title %}Weekly digest - {{ SITENAME }}{% endblock %}
+{% block content %}
+{% set week = articles|weekly %}
+{% if week %}
+<section class="band pad lake">
+    <div class="inner split digest-top">
+        <div class="wide">
+            <p class="kicker">Weekly digest, {{ week.label }}</p>
+            <h1>{{ week.lead.title }}</h1>
+            <p>{{ week.stories|length }} Nepal {{ 'story' if week.stories|length == 1 else 'stories' }} from {{ week.publishers }} {{ 'publisher' if week.publishers == 1 else 'publishers' }}. Each headline opens the original article.</p>
+        </div>
+        <dl class="bars">
+            {% for name, n in week.topics %}<div><dt>{{ name|e }}</dt><dd><i style="width:{{ (100 * n / week.topics[0][1])|round|int }}%"></i><b>{{ n }}</b></dd></div>
+            {% endfor %}
+        </dl>
+    </div>
+</section>
+<section class="band pad"><div class="inner">
+    {% for name, stories in week.groups %}
+    <div class="digest-group"><h2>{{ name|e }}</h2><div>{% for a in stories %}{{ ui.story(a, false) }}{% endfor %}</div></div>
+    {% endfor %}
+</div></section>
+{% else %}
+<section class="band pad"><div class="inner"><h1>Weekly digest</h1><p>The first digest is on its way.</p></div></section>
+{% endif %}
+{% endblock %}

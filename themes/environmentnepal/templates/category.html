@@ -1,77 +1,36 @@
 {% extends "base.html" %}
-{% block title %}{{ category }}{% endblock %}
+{% import "_parts.html" as ui with context %}
+{% block title %}{{ category|e }} - {{ SITENAME }}{% endblock %}
 {% block content %}
-<section class="category-page">
-    <div class="category-inner">
-        <h2 class="section-heading">{{ category }}</h2>
-
-        {% if category == 'Parks' %}
-        <div class="parks-grid">
-            {% for article in articles %}
-            <article class="park-card">
-                <a href="{{ SITEURL }}/{{ article.url }}">
-                    {% if article.image %}
-                    <div class="park-card-img" style="background-image: url('{{ article.image }}');"></div>
-                    {% else %}
-                    <div class="park-card-img park-placeholder">
-                        <span>{{ article.title[:2] }}</span>
-                    </div>
-                    {% endif %}
-                    <div class="park-card-text">
-                        <h3>{{ article.title }}</h3>
-                        <p class="meta">Established {{ article.date.strftime('%Y') }}</p>
-                        <p class="park-snippet">{{ article.summary }}</p>
-                    </div>
-                </a>
-            </article>
-            {% endfor %}
-        </div>
-        {% elif category == 'Books' %}
-        <div class="books-grid">
-            {% for article in articles %}
-            <article class="book-card">
-                <a href="{{ SITEURL }}/{{ article.url }}">
-                    {% if article.cover %}
-                    <div class="book-card-cover"><img src="{{ article.cover }}" alt="{{ article.title }}" /></div>
-                    {% else %}
-                    <div class="book-card-cover book-cover-placeholder">
-                        <span>{{ article.title[:1] }}</span>
-                    </div>
-                    {% endif %}
-                    <div class="book-card-text">
-                        <h3>{{ article.title }}</h3>
-                        <p class="meta">{{ article.author }} | {{ article.date.strftime('%Y') }}</p>
-                    </div>
-                </a>
-            </article>
-            {% endfor %}
-        </div>
-        {% else %}
-        {% set cats = articles_page.object_list if articles_page else articles %}
-        <div class="category-list">
-            {% for article in cats %}
-            {% set link = article.source_url if article.source_url else SITEURL ~ '/' ~ article.url %}
-            <article class="category-item">
-                <a href="{{ link }}" target="_blank" rel="noopener nofollow">
-                    <h3>{{ article.title }}</h3>
-                    <p class="meta">{{ article.category }} | {{ article.source|default('News') }} | {{ article.date|strftime('%d %B %Y') }}</p>
-                    <p class="category-snippet">{{ article.summary|truncate(200) }}</p>
-                </a>
-            </article>
-            {% endfor %}
-        </div>
-        {% if articles_page and articles_page.has_other_pages() %}
-        <nav class="pagination">
-            {% if articles_page.has_previous() %}
-            <a href="{{ SITEURL }}/{{ articles_previous_page.url }}" class="pagination-prev">&larr; Newer</a>
-            {% endif %}
-            <span class="pagination-info">Page {{ articles_page.number }} of {{ articles_paginator.num_pages }}</span>
-            {% if articles_page.has_next() %}
-            <a href="{{ SITEURL }}/{{ articles_next_page.url }}" class="pagination-next">Older &rarr;</a>
-            {% endif %}
-        </nav>
-        {% endif %}
-        {% endif %}
+<section class="band pad"><div class="inner">
+    {% if category == 'Parks' %}
+    <h1>Nepal’s national parks</h1>
+    <div class="cards">
+        {% for a in articles|sort(attribute='title') %}
+        <a class="card" href="{{ SITEURL }}/{{ a.url }}">
+            {% if a.image %}<img src="{{ a.image }}" alt="" loading="lazy" />{% endif %}
+            <h2>{{ a.title }}</h2>
+            <p class="meta">Established {{ a.date.year }}</p>
+        </a>
+        {% endfor %}
     </div>
-</section>
+    {% elif category == 'Books' %}
+    <h1>Books</h1>
+    <div class="cards books">
+        {% for a in articles %}
+        <a class="card" href="{{ SITEURL }}/{{ a.url }}">
+            {% if a.cover %}<img src="{{ a.cover }}" alt="" loading="lazy" />{% endif %}
+            <h2>{{ a.title }}</h2>
+            <p class="meta">{{ a.author }}</p>
+        </a>
+        {% endfor %}
+    </div>
+    {% else %}
+    <h1>{{ category|e }}</h1>
+    {{ ui.topics(category.name) }}
+    {% for a in articles_page.object_list %}{{ ui.story(a, false) }}{% endfor %}
+    {{ ui.pager(articles_page, articles_paginator, articles_previous_page, articles_next_page) }}
+    <p><a href="{{ SITEURL }}/feeds/{{ category.slug }}.rss.xml">Follow {{ category|e }} by RSS</a></p>
+    {% endif %}
+</div></section>
 {% endblock %}

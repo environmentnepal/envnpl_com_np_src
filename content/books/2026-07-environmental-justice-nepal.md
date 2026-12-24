@@ -50,6 +50,6 @@ Environmental Justice in Nepal fills a significant gap in the English-language l
 
 ---
 
-*Each month, EnvironmentNEPAL features a book about the environment, conservation, or nature writing with a connection to Nepal. [See all books →](/books.html)*
+*Each month, EnvironmentNEPAL features a book about the environment, conservation, or nature writing with a connection to Nepal. [See all books →](/category/books.html)*
 
 *Environmental Justice in Nepal is available as a free open-access download at [Taylor & Francis](https://www.taylorfrancis.com/books/oa-edit/10.4324/9781003371175).*

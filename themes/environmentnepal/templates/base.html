@@ -4,14 +4,14 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{% block title %}{{ SITENAME }}{% endblock %}</title>
+    <meta name="description" content="{% block description %}Environment news from Nepal, collected daily from Nepali and international publishers.{% endblock %}" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css?v=4" />
-    {% if FEED_ALL_ATOM %}
-    <link href="{{ FEED_DOMAIN }}/{{ FEED_ALL_ATOM }}" type="application/atom+xml" rel="alternate" title="{{ SITENAME }} Atom Feed" />
-    {% endif %}
-    <!-- Google tag (gtag.js) -->
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css?v=5" />
+    <link href="{{ SITEURL }}/{{ FEED_ALL_RSS }}" type="application/rss+xml" rel="alternate" title="{{ SITENAME }}: all stories" />
+    {% if SITEURL %}
+    <!-- Google tag (gtag.js): left out of local previews -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YWRSL3MG9T"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -20,41 +20,39 @@
 
       gtag('config', 'G-YWRSL3MG9T');
     </script>
+    {% endif %}
 </head>
 <body>
-    <!-- Header -->
-    <header class="site-header">
-        <div class="header-inner">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header band">
+        <div class="inner">
             <a href="{{ SITEURL }}/" class="site-logo">{{ SITENAME }}</a>
-            <nav class="site-nav">
-                <ul>
-                    <li><a href="{{ SITEURL }}/">Home</a></li>
-                    <li><a href="{{ SITEURL }}/archives.html">News</a></li>
-                    <li><a href="{{ SITEURL }}/category/parks.html">Parks</a></li>
-                    <li><a href="{{ SITEURL }}/category/books.html">Books</a></li>
-                    <li><a href="{{ SITEURL }}/pages/data.html">Data</a></li>
-                </ul>
+            <nav aria-label="Main">
+                <a href="{{ SITEURL }}/archives.html">News</a>
+                <a href="{{ SITEURL }}/digest.html">Weekly digest</a>
+                <a href="{{ SITEURL }}/category/parks.html">Parks</a>
+                <a href="{{ SITEURL }}/category/books.html">Books</a>
+                <a href="{{ SITEURL }}/pages/data.html">Data</a>
+                <a href="{{ SITEURL }}/#rss">RSS</a>
             </nav>
         </div>
     </header>
 
-
-
-    <main>
+    <main id="main">
         {% block content %}{% endblock %}
     </main>
 
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="footer-inner">
-            <div class="footer-links">
-                <a href="{{ SITEURL }}/pages/about-us.html">About Us</a>
+    <footer class="site-footer band">
+        <div class="inner">
+            <p>We collect headlines automatically and link every one to its publisher. We never republish full articles.</p>
+            <nav aria-label="Footer">
+                <a href="{{ SITEURL }}/pages/about-us.html">About us</a>
+                <a href="{{ SITEURL }}/pages/contact.html">Contact</a>
                 <a href="{{ SITEURL }}/pages/privacy.html">Privacy</a>
                 <a href="{{ SITEURL }}/pages/dmca.html">DMCA</a>
-                <a href="{{ SITEURL }}/pages/contact.html">Contact</a>
                 <a href="{{ SITEURL }}/pages/advertise.html">Advertise</a>
-            </div>
-            <p class="footer-copy">&copy; {{ SITENAME }}. Independent coverage of Nepal's environment.</p>
+            </nav>
+            {% block credits %}{% endblock %}
         </div>
     </footer>
 </body>

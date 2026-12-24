@@ -16,6 +16,9 @@ def clean_snippet(raw, title="", limit=LIMIT):
     text = re.sub(r"^\s*[A-Z][a-z]+\.\s*(?=[A-Z])", "", text)                    # Kathmandu. 
     text = re.sub(r"(?<=[a-z]{2})([.!?])(?=[A-Z])", r"\1 ", text)                 # "end.Next"
     text = re.sub(r"\s+", " ", text).strip()
+    glued = re.search(r"(?<=[a-z0-9])(?<!Mc)(?<!Mac)(?=[A-Z][a-z])", text[60:])     # "...in AugustClimate..."
+    if glued:
+        return text[:60 + glued.start()] + "."  # the Guardian runs its standfirst into the article text
     if not text or text.lower() == title.strip().lower() or len(text) < 25:
         return ""
     complete = len(raw or "") < limit - 2 and text[-1] in ".!?’”\"'"

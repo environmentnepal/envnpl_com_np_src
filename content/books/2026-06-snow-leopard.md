@@ -27,4 +27,4 @@ The Snow Leopard won the National Book Award in 1979 and has never been out of p
 
 ---
 
-*Each month, EnvironmentNEPAL features a book about the environment, conservation, or nature writing with a connection to Nepal. [See all books →](/books.html)*
+*Each month, EnvironmentNEPAL features a book about the environment, conservation, or nature writing with a connection to Nepal. [See all books →](/category/books.html)*

@@ -1,0 +1,32 @@
+{% macro link(a) %}{% if a.source_url %}<a href="{{ a.source_url|e }}" rel="noopener nofollow">{{ a.title }}</a>{% else %}<a href="{{ SITEURL }}/{{ a.url }}">{{ a.title }}</a>{% endif %}{% endmacro %}
+
+{% macro meta(a) %}<p class="meta">{{ a.source|default(SITENAME) }}, <time datetime="{{ a.date.strftime('%Y-%m-%d') }}">{{ a.date.day }} {{ a.date.strftime('%b %Y') }}</time></p>{% endmacro %}
+
+{% macro story(a, topic=true) %}
+<article class="story">
+    {% if topic %}<p class="topic"><a href="{{ SITEURL }}/{{ a.category.url }}">{{ a.category|e }}</a></p>{% endif %}
+    <div>
+        <h3>{{ link(a) }}</h3>
+        {% if a.snippet %}<p>{{ a.snippet }}</p>{% endif %}
+        {{ meta(a) }}
+    </div>
+</article>
+{% endmacro %}
+
+{% macro topics(current='') %}
+<nav class="topics" aria-label="Topics">
+    <a href="{{ SITEURL }}/archives.html"{% if current == 'All' %} aria-current="page"{% endif %}>All</a>
+    {% for name, slug in TOPICS %}<a href="{{ SITEURL }}/category/{{ slug }}.html"{% if current == name %} aria-current="page"{% endif %}>{{ name|e }}</a>
+    {% endfor %}
+</nav>
+{% endmacro %}
+
+{% macro pager(page, paginator, prev, next) %}
+{% if page.has_other_pages() %}
+<nav class="pager" aria-label="Pages">
+    {% if page.has_previous() %}<a href="{{ SITEURL }}/{{ prev.url }}">Newer stories</a>{% endif %}
+    <span>Page {{ page.number }} of {{ paginator.num_pages }}</span>
+    {% if page.has_next() %}<a href="{{ SITEURL }}/{{ next.url }}">Older stories</a>{% endif %}
+</nav>
+{% endif %}
+{% endmacro %}
