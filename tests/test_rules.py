@@ -104,3 +104,22 @@ def test_banner_follows_topic_and_can_be_chosen():
     assert banner(weekly([story(14, "Pollution", banner="rara")], TODAY))["name"] == "rara"
     pair = [banner(weekly([story(d, "Disasters")], TODAY))["name"] for d in (8, 15)]
     assert len(set(pair)) == 2
+
+
+def test_general_politics_is_not_sent_for_review():
+    assert decide("Foreign Minister Khanal meets injured Nepali peacekeepers in Israel", "", "The Annapurna Express").status == "drop"
+    assert decide("Nepal urges global action to connect mountain-to-sea early warning system", "", "The Annapurna Express").status == "review"
+
+
+def test_snippet_never_over_limit():
+    raw = "Families gathered at the edge of the forest to say goodbye while officials read out names " * 3 + "in AugustThe next part"
+    assert 0 < len(clean_snippet(raw)) <= 200
+
+
+def test_daily_checks(tmp_path):
+    from daily import problem
+    good = "---\nTitle: T\nDate: 2026-12-01 10:00\nCategory: Climate\nSource: X\nSource_URL: https://x.org/a\nSlug: t\nSnippet: s\n---\n"
+    f = tmp_path / "a.md"
+    for text, ok in [(good, True), (good + "\nWhole article", False), (good.replace("Climate", "climate"), False), (good.replace("https://x.org/a", ""), False)]:
+        f.write_text(text)
+        assert (problem(f) is None) == ok

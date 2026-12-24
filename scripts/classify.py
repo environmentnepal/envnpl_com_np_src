@@ -17,6 +17,11 @@ CATEGORIES = ["Disasters", "Weather", "Climate", "Wildlife & Parks",
 # International outlets: a story must name Nepal (or the Himalaya) to be kept.
 GLOBAL_SOURCES = {"Stimson", "UNESCO", "Dialogue Earth", "The Guardian Environment", "Carbon Brief"}
 
+# These send us environment stories only, so an unclear one is worth a look. From general news sites it is not,
+# unless the text has at least one of the GREEN words.
+GREEN_SOURCES = {"Mongabay Nepal", "Kathmandu Post", "OnlineKhabar", "Nepali Times"} | GLOBAL_SOURCES
+GREEN = r"environment\w*|early warning|mountains?|nature|natural|green|sustainab\w+|agricultur\w+|tourism|trek\w*|infrastructure"
+
 # (pattern, weight). Each pattern counts once per field. Order of topics breaks ties.
 TOPICS = {
     "Disasters": [
@@ -113,7 +118,7 @@ def decide(title, snippet="", source="", url=""):
     if _has(OFF_TOPIC, title):
         return Decision("drop", None, tags, "not an environment story")
     if scores[category] == 0:
-        if is_nepal(text):
+        if is_nepal(text) and (source in GREEN_SOURCES or _has(GREEN, text)):
             return Decision("review", None, tags, "no clear topic")
         return Decision("drop", None, tags, "no Nepal link and no clear topic")
     if is_nepal(title):
