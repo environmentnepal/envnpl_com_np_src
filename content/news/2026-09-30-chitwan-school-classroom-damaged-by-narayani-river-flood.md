@@ -5,7 +5,6 @@ Category: wildlife
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/81523/teachers-and-students-cleaning-up-the-floodwaters-of-the-narayani-river-at-school-photos
 Slug: chitwan-school-classroom-damaged-by-narayani-river-flood
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

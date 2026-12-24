@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/81199/untouchable-prices-in-kathmandu-valley-farmers-vegetables-rotting
 Slug: floods-and-landslides-disrupt-nepals-economy-and-daily-life
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

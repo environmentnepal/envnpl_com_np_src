@@ -7,7 +7,7 @@ PATH = "content"
 STATIC_PATHS = ['images', 'static']
 
 
-TIMEZONE = 'Europe/Rome'
+TIMEZONE = 'Asia/Kathmandu'
 
 DEFAULT_LANG = 'en'
 
@@ -32,8 +32,6 @@ LINKS = (
 SOCIAL = (
 
 )
-
-DEFAULT_PAGINATION = 10
 
 NEWEST_FIRST_ARCHIVES = True
 

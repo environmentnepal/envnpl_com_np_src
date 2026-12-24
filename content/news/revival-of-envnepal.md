@@ -5,7 +5,7 @@ Category: Climate
 Tags: nepal, environment
 Slug: revival-of-envnepal
 Author: environmentnepal
-Status: published
+Status: hidden
 Summary: What might this rebirth look like? Perhaps a sleek, modern design to replace the dated frameworks of yesteryear. Maybe fresh content—articles, reports, or interactive tools—to engage 
 
 For those who keep an eye on Nepal's digital landscape, `environmentnepal.com.np` might ring a bell—or perhaps it’s a faint echo from the past. This website, once a hub (presumably) for environmental discourse in Nepal, had slipped into a prolonged period of inactivity. Thanks to the wonders of `archive.org`, we can trace its quiet years, where snapshots reveal a site left dormant, gathering digital dust like an abandoned outpost in the vast wilderness of the internet.

@@ -5,7 +5,6 @@ Category: environment
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/11/human-crow-relations-show-strain-as-kathmandu-observes-annual-day-of-the-crow/
 Slug: human-crow-relations-show-strain-as-kathmandu-observes-annual-day-of-the-crow
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

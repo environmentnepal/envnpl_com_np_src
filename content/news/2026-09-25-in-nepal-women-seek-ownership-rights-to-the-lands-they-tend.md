@@ -5,7 +5,6 @@ Category: environment
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/09/in-nepal-women-seek-ownership-rights-to-the-lands-they-tend/
 Slug: in-nepal-women-seek-ownership-rights-to-the-lands-they-tend
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

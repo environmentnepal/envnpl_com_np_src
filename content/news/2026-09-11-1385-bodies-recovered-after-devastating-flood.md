@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/78828/4-bodies-found-in-timure-khaltis-mobile-phone-reveals-identities
 Slug: 1385-bodies-recovered-after-devastating-flood
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

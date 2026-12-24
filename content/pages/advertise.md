@@ -10,9 +10,8 @@ EnvironmentNEPAL reaches an audience of environmental professionals, researchers
 ## Why Advertise Here?
 
 - **Targeted audience** — Readers specifically interested in climate, wildlife, forestry, water, pollution, and environmental policy
-- **Nepal focus** — 100% of our content covers Nepal's environment
+- **Nepal focus** — we only collect stories about Nepal's environment
 - **Clean, uncluttered design** — Your message stands out
-- **No tracking** — We respect reader privacy (no behavioral targeting)
 
 ## Available Placements
 
@@ -20,11 +19,10 @@ EnvironmentNEPAL reaches an audience of environmental professionals, researchers
 |-----------|-------------|--------|
 | Sidebar banner | 300×250 px, right sidebar | Static image |
 | Section sponsor | "Supported by [Your Brand]" in section header | Text + logo |
-| Podcast sponsor | 15-second mention in weekly podcast | Audio |
 | Book of the Month | Co-branded book recommendation | Content |
 
 ## Contact
 
-Email: advertise@environmentnepal.com.np
+Email: info@environmentnepal.com.np
 
 We'll send you our rate card and audience statistics.

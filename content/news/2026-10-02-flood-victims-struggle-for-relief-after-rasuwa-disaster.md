@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/82011/how-do-bhotekoshi-flood-victims-get-relief-in-the-kathmandu-valley
 Slug: flood-victims-struggle-for-relief-after-rasuwa-disaster
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

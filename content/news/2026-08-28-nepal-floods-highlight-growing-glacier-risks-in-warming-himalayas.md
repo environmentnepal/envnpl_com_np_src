@@ -5,7 +5,6 @@ Category: climate
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/short-article/2026/08/nepal-floods-highlight-growing-glacier-risks-in-warming-himalayas/
 Slug: nepal-floods-highlight-growing-glacier-risks-in-warming-himalayas
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

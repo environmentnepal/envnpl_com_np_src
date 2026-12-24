@@ -5,7 +5,6 @@ Category: disaster
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/88403/lifeline-connecting-the-capital-in-trouble-temporary-repairs-required
 Slug: roads-connecting-kathmandu-face-high-landslide-risk
-Snippet: Kathmandu. Dozens of places on the Naudhungga-Muglin and Narayangadh-Muglin road sections, which serve as the main 'lifeline' connecting the federal capital Kathmandu with various parts of the country
-Summary: Kathmandu. Dozens of places on the Naudhungga-Muglin and Narayangadh-Muglin road sections, which serve as the main 'lifeline' connecting the federal capital Kathmandu with various parts of the country
+Snippet: Dozens of places on the Naudhungga-Muglin and Narayangadh-Muglin road sections, which serve as the main 'lifeline' connecting the federal capital Kathmandu with various parts of the…
+Summary: Dozens of places on the Naudhungga-Muglin and Narayangadh-Muglin road sections, which serve as the main 'lifeline' connecting the federal capital Kathmandu with various parts of the…
 ---
-

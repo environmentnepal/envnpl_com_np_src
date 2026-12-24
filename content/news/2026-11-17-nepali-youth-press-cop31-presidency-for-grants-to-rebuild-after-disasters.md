@@ -9,4 +9,3 @@ Image: https://assets-api.kathmandupost.com/thumb.php?src=https://assets-cdn.kat
 Snippet: Activists tell Australian negotiators in Antalya that countries that did little to cause the climate crisis should not have to borrow to recover from it.
 Summary: Activists tell Australian negotiators in Antalya that countries that did little to cause the climate crisis should not have to borrow to recover from it.
 ---
-

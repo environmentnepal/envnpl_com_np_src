@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/77513/opposition-parties-conclude-that-the-government-has-failed-in-disaster-management-ruling-party-also-does-not-seem-satisfied
 Slug: government-faces-criticism-over-flood-response
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

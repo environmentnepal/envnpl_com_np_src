@@ -9,4 +9,3 @@ Image: https://assets-api.kathmandupost.com/thumb.php?src=https://assets-cdn.kat
 Snippet: ICIMOD warns of increased rainfall in the foothills and heavier snowfall at higher elevations, raising the risk of floods, landslides and avalanches in parts of the western Himalaya.
 Summary: ICIMOD warns of increased rainfall in the foothills and heavier snowfall at higher elevations, raising the risk of floods, landslides and avalanches in parts of the western Himalaya.
 ---
-

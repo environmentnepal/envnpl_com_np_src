@@ -8,21 +8,6 @@ sources:
     check_frequency_hours: 24
     extractor: nepalitimes_api
     slug_file: "scripts/nepalitimes_slugs.json"
-    category_mapping:
-      - keywords: ["climate", "weather", "temperature", "warming", "carbon", "emission", "glacier", "monsoon", "el nino"]
-        category: climate
-      - keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "wild animal", "species", "bird", "biodiversity", "habitat", "conservation", "park", "wwf", "buffer zone"]
-        category: wildlife
-      - keywords: ["forest", "deforestation", "tree", "timber", "jungle", "plantation", "logging", "natural capital"]
-        category: forestry
-      - keywords: ["river", "lake", "glacier", "water", "wetland", "irrigation", "drinking", "flood", "hydropower"]
-        category: water
-      - keywords: ["pollution", "air quality", "waste", "plastic", "sewage", "toxic", "chemical", "smog"]
-        category: pollution
-      - keywords: ["earthquake", "flood", "landslide", "avalanche", "disaster", "fire", "storm", "drought"]
-        category: disaster
-      - keywords: ["policy", "regulation", "law", "government", "ministry", "act", "agreement", "treaty"]
-        category: policy
 
   - name: "Mongabay Nepal"
     url: "https://news.mongabay.com/list/nepal/"
@@ -36,21 +21,6 @@ sources:
       url: "a@href"
       snippet: ""
       date: ".date"
-    category_mapping:
-      - keywords: ["climate", "weather", "temperature", "warming", "carbon", "cop"]
-        category: climate
-      - keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "wild animal", "species", "biodiversity", "wwf", "buffer zone"]
-        category: wildlife
-      - keywords: ["forest", "deforestation", "tree", "timber", "jungle", "plantation"]
-        category: forestry
-      - keywords: ["river", "lake", "glacier", "water", "wetland"]
-        category: water
-      - keywords: ["pollution", "air quality", "waste", "plastic"]
-        category: pollution
-      - keywords: ["earthquake", "flood", "landslide", "disaster", "fire"]
-        category: disaster
-      - keywords: ["policy", "regulation", "law", "government"]
-        category: policy
 
   - name: "Ratopati English"
     url: "https://english.ratopati.com"
@@ -63,21 +33,6 @@ sources:
       url: "h3 a@href"
       snippet: "p"
       date: "time"
-    category_mapping:
-      - keywords: ["climate", "temperature", "warming", "carbon", "emission", "greenhouse", "cop"]
-        category: climate
-      - keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "species", "bird", "biodiversity", "habitat", "park", "parsa", "chitwan", "conservation"]
-        category: wildlife
-      - keywords: ["forest", "deforestation", "tree", "timber", "jungle", "plantation", "logging"]
-        category: forestry
-      - keywords: ["river", "lake", "glacier", "water", "wetland", "pond", "irrigation", "drinking", "flood"]
-        category: water
-      - keywords: ["pollution", "air quality", "waste", "plastic", "sewage", "toxic", "chemical", "emission"]
-        category: pollution
-      - keywords: ["earthquake", "flood", "landslide", "avalanche", "disaster", "fire", "storm", "drought"]
-        category: disaster
-      - keywords: ["policy", "regulation", "law", "government", "ministry", "act", "agreement", "treaty", "budget"]
-        category: policy
 
   - name: "Kathmandu Post"
     url: "https://kathmandupost.com/climate-environment"
@@ -92,21 +47,6 @@ sources:
       title: ""
       url: ""
       snippet: ""
-    category_mapping:
-      - keywords: ["climate", "weather", "temperature", "warming", "carbon", "emission", "greenhouse", "monsoon", "el nino", "la nina"]
-        category: climate
-      - keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "species", "bird", "biodiversity", "habitat", "conservation", "ecosystem"]
-        category: wildlife
-      - keywords: ["forest", "deforestation", "tree", "timber", "jungle", "plantation", "logging"]
-        category: forestry
-      - keywords: ["river", "lake", "glacier", "water", "wetland", "irrigation", "drinking", "flood", "hydropower"]
-        category: water
-      - keywords: ["pollution", "air quality", "waste", "plastic", "sewage", "toxic", "chemical", "emission"]
-        category: pollution
-      - keywords: ["earthquake", "flood", "landslide", "avalanche", "disaster", "fire", "storm", "drought"]
-        category: disaster
-      - keywords: ["policy", "regulation", "law", "government", "ministry", "act", "agreement", "treaty"]
-        category: policy
 
   - name: "The Rising Nepal"
     url: "https://risingnepaldaily.com/category/environment"
@@ -121,21 +61,6 @@ sources:
       url: "h2 a@href, h3 a@href"
       snippet: "p"
       date: "time, .date"
-    category_mapping:
-      - keywords: ["climate", "weather", "temperature", "warming", "carbon", "emission"]
-        category: climate
-      - keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "species", "bird", "biodiversity"]
-        category: wildlife
-      - keywords: ["forest", "deforestation", "tree", "timber", "jungle", "plantation"]
-        category: forestry
-      - keywords: ["river", "lake", "glacier", "water", "wetland", "irrigation", "drinking"]
-        category: water
-      - keywords: ["pollution", "air quality", "waste", "plastic", "sewage", "toxic", "chemical"]
-        category: pollution
-      - keywords: ["earthquake", "flood", "landslide", "avalanche", "disaster", "fire", "storm"]
-        category: disaster
-      - keywords: ["policy", "regulation", "law", "government", "ministry", "act", "agreement", "treaty"]
-        category: policy
 
   - name: "Nepalnews"
     url: "https://www.nepalnews.com/s/environment"
@@ -150,21 +75,6 @@ sources:
       url: "h3 a@href, h2 a@href"
       snippet: "p, .excerpt"
       date: "time, .date"
-    category_mapping:
-      - keywords: ["climate", "weather", "temperature", "warming", "carbon", "emission"]
-        category: climate
-      - keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "species", "bird", "biodiversity"]
-        category: wildlife
-      - keywords: ["forest", "deforestation", "tree", "timber", "jungle", "plantation"]
-        category: forestry
-      - keywords: ["river", "lake", "glacier", "water", "wetland", "irrigation", "drinking"]
-        category: water
-      - keywords: ["pollution", "air quality", "waste", "plastic", "sewage", "toxic", "chemical"]
-        category: pollution
-      - keywords: ["earthquake", "flood", "landslide", "avalanche", "disaster", "fire", "storm"]
-        category: disaster
-      - keywords: ["policy", "regulation", "law", "government", "ministry", "act", "agreement", "treaty"]
-        category: policy
 
   - name: "OnlineKhabar"
     url: "https://www.onlinekhabar.com/category/environment"
@@ -179,21 +89,6 @@ sources:
       url: "h2 a@href, h3 a@href"
       snippet: "p, .excerpt"
       date: "time, .date"
-    category_mapping:
-      - keywords: ["climate", "weather", "temperature", "warming", "carbon", "cop"]
-        category: climate
-      - keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "wild animal", "species", "wwf", "buffer zone"]
-        category: wildlife
-      - keywords: ["forest", "deforestation", "tree", "timber", "jungle"]
-        category: forestry
-      - keywords: ["river", "lake", "glacier", "water", "wetland"]
-        category: water
-      - keywords: ["pollution", "air quality", "waste", "plastic"]
-        category: pollution
-      - keywords: ["earthquake", "flood", "landslide", "disaster", "fire"]
-        category: disaster
-      - keywords: ["policy", "regulation", "law", "government"]
-        category: policy
 
   - name: "MyRepublica"
     url: "https://myrepublica.nagariknetwork.com/news/environment"
@@ -226,21 +121,6 @@ sources:
       snippet: "p, .summary, .excerpt"
       date: "time, .date, .published"
       image: "img@data-src, img@src, img@data-lazy-src"
-    category_mapping:
-      - keywords: ["climate", "warming", "carbon", "emission", "monsoon", "environment", "nature", "ecology", "sustainability", "renewable", "cop"]
-        category: climate
-      - keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "wild animal", "bird", "biodiversity", "conservation", "park", "wwf", "buffer zone"]
-        category: wildlife
-      - keywords: ["forest", "deforestation", "tree", "timber", "jungle", "plantation"]
-        category: forestry
-      - keywords: ["river", "lake", "glacier", "water", "wetland", "flood", "hydropower"]
-        category: water
-      - keywords: ["pollution", "air quality", "waste", "plastic", "sewage"]
-        category: pollution
-      - keywords: ["earthquake", "flood", "landslide", "avalanche", "disaster", "fire"]
-        category: disaster
-      - keywords: ["policy", "regulation", "law", "government", "ministry"]
-        category: policy
 
   - name: "RecordNepal"
     url: "https://www.recordnepal.com/"
@@ -257,21 +137,6 @@ sources:
       url: ""
       snippet: ""
       date: ""
-    category_mapping:
-      - keywords: ["climate", "warming", "carbon", "emission", "glacier", "monsoon", "environment", "nature", "ecology", "sustainability", "renewable", "cop"]
-        category: climate
-      - keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "wild animal", "bird", "biodiversity", "conservation", "park", "wwf", "buffer zone"]
-        category: wildlife
-      - keywords: ["forest", "deforestation", "tree", "timber", "jungle"]
-        category: forestry
-      - keywords: ["river", "lake", "glacier", "water", "wetland", "flood", "hydropower"]
-        category: water
-      - keywords: ["pollution", "air quality", "waste", "plastic", "sewage"]
-        category: pollution
-      - keywords: ["earthquake", "flood", "landslide", "avalanche", "disaster", "fire", "storm"]
-        category: disaster
-      - keywords: ["policy", "regulation", "law", "government", "ministry"]
-        category: policy
 
   - name: "The Annapurna Express"
     url: "https://theannapurnaexpress.com/category/environment/"
@@ -288,21 +153,6 @@ sources:
       url: ""
       snippet: ""
       date: ""
-    category_mapping:
-      - keywords: ["climate", "warming", "carbon", "emission", "glacier", "monsoon", "environment", "nature", "ecology", "sustainability", "renewable", "cop"]
-        category: climate
-      - keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "wild animal", "bird", "biodiversity", "conservation", "park", "wwf", "buffer zone"]
-        category: wildlife
-      - keywords: ["forest", "deforestation", "tree", "timber", "jungle"]
-        category: forestry
-      - keywords: ["river", "lake", "glacier", "water", "wetland", "flood", "hydropower"]
-        category: water
-      - keywords: ["pollution", "air quality", "waste", "plastic", "sewage"]
-        category: pollution
-      - keywords: ["earthquake", "flood", "landslide", "disaster", "fire", "storm"]
-        category: disaster
-      - keywords: ["policy", "regulation", "law", "government"]
-        category: policy
 
   # ====================== INTERNATIONAL ADDITIONS ======================
   # global: true + env_section: true → only Nepal/South-Asia-tagged env stories kept.
@@ -321,15 +171,6 @@ sources:
       url: ""
       snippet: ""
       date: ""
-    category_mapping:
-      - category: climate
-        keywords: ["climate", "warming", "carbon", "emission", "glacier", "himalaya", "himalayan", "energy transition", "glacial lake"]
-      - category: water
-        keywords: ["river", "lake", "glacier", "water", "flood", "wetland"]
-      - category: wildlife
-        keywords: ["tiger", "rhino", "elephant", "wildlife", "biodiversity", "conservation"]
-      - category: policy
-        keywords: ["policy", "regulation", "government", "treaty", "agreement", "un climate", "cop"]
 
   - name: "UNESCO"
     url: "https://www.unesco.org/en/climate-change"
@@ -345,15 +186,6 @@ sources:
       url: "a@href"
       snippet: "p"
       date: "time, .date"
-    category_mapping:
-      - category: climate
-        keywords: ["climate", "warming", "carbon", "emission", "glacier", "adapt", "khumbu", "snow", "water"]
-      - category: wildlife
-        keywords: ["tiger", "rhino", "elephant", "wildlife", "biodiversity", "conservation", "park"]
-      - category: water
-        keywords: ["river", "lake", "glacier", "water", "wetland", "flood"]
-      - category: policy
-        keywords: ["policy", "regulation", "government", "treaty", "agenda", "action"]
 
   - name: "Dialogue Earth"
     url: "https://dialogue.earth/en/rss/"
@@ -369,21 +201,6 @@ sources:
       url: ""
       snippet: ""
       date: ""
-    category_mapping:
-      - category: climate
-        keywords: ["climate", "warming", "carbon", "emission", "glacier", "monsoon", "environment", "nature", "ecology", "sustainability", "renewable", "cop"]
-      - category: wildlife
-        keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "wild animal", "bird", "biodiversity", "conservation", "park", "wwf", "buffer zone"]
-      - category: forestry
-        keywords: ["forest", "deforestation", "tree", "timber", "jungle"]
-      - category: water
-        keywords: ["river", "lake", "glacier", "water", "wetland", "flood", "hydropower"]
-      - category: pollution
-        keywords: ["pollution", "air quality", "waste", "plastic", "sewage"]
-      - category: disaster
-        keywords: ["earthquake", "flood", "landslide", "disaster", "fire", "storm"]
-      - category: policy
-        keywords: ["policy", "regulation", "law", "government"]
 
   - name: "The Guardian Environment"
     url: "https://www.theguardian.com/environment/rss"
@@ -399,21 +216,6 @@ sources:
       url: ""
       snippet: ""
       date: ""
-    category_mapping:
-      - category: climate
-        keywords: ["climate", "weather", "warming", "carbon", "emission", "glacier"]
-      - category: wildlife
-        keywords: ["tiger", "rhino", "elephant", "poaching", "wildlife", "biodiversity", "conservation"]
-      - category: forestry
-        keywords: ["forest", "deforestation", "tree", "timber", "jungle"]
-      - category: water
-        keywords: ["river", "lake", "glacier", "water", "wetland", "flood"]
-      - category: pollution
-        keywords: ["pollution", "air quality", "waste", "plastic", "sewage"]
-      - category: disaster
-        keywords: ["earthquake", "flood", "landslide", "disaster", "fire", "storm", "drought"]
-      - category: policy
-        keywords: ["policy", "regulation", "law", "government"]
 
   - name: "Carbon Brief"
     url: "https://www.carbonbrief.org/feed/"
@@ -429,10 +231,3 @@ sources:
       url: ""
       snippet: ""
       date: ""
-    category_mapping:
-      - category: climate
-        keywords: ["climate", "weather", "warming", "carbon", "emission", "glacier", "hindu kush"]
-      - category: water
-        keywords: ["river", "lake", "glacier", "water", "wetland", "flood"]
-      - category: policy
-        keywords: ["policy", "regulation", "law", "government", "paris", "cop"]

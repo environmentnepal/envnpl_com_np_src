@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/77496/163000-homes-in-koshi-province-at-risk-of-disaster
 Slug: koshi-province-faces-major-displacement-risk-due-to-floods-and-landslides
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

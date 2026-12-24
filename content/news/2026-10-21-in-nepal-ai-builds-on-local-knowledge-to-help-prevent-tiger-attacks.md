@@ -5,7 +5,6 @@ Category: wildlife
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/10/in-nepal-ai-builds-on-local-knowledge-to-help-prevent-tiger-attacks/
 Slug: in-nepal-ai-builds-on-local-knowledge-to-help-prevent-tiger-attacks
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

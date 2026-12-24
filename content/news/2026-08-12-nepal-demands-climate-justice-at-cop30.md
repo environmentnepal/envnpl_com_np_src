@@ -5,7 +5,6 @@ Category: climate
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/60073/
 Slug: nepal-demands-climate-justice-at-cop30
-Snippet: Nepal demands climate justice at COP30
-Summary: Nepal demands climate justice at COP30
+Snippet:
+Summary:
 ---
-

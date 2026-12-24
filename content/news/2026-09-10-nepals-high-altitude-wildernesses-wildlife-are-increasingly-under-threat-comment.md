@@ -5,7 +5,6 @@ Category: wildlife
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/09/nepals-high-altitude-wildernesses-wildlife-are-increasingly-under-threat-commentary/
 Slug: nepals-high-altitude-wildernesses-wildlife-are-increasingly-under-threat-comment
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

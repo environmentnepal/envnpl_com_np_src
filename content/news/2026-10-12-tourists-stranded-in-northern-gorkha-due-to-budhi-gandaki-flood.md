@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/83491/tourists-stranded-on-the-annapurna-circuit-await-rescue-from-jagat-and-chhekampar
 Slug: tourists-stranded-in-northern-gorkha-due-to-budhi-gandaki-flood
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

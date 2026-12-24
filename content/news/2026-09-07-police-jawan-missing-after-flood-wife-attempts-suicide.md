@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/78223/police-constable-ashish-still-missing-wife-waiting-in-hospital-bed
 Slug: police-jawan-missing-after-flood-wife-attempts-suicide
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

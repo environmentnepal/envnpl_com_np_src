@@ -5,7 +5,6 @@ Category: wildlife
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/short-article/2026/11/ai-tiger-warning-system-rooted-in-local-knowledge-stalls-for-lack-of-support/
 Slug: ai-tiger-warning-system-rooted-in-local-knowledge-stalls-for-lack-of-support
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

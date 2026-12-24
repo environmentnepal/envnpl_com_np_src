@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/81203/we-cant-sleep-when-it-rains
 Slug: residents-of-shuklaphanta-municipality-face-flood-and-erosion-risks-due-to-uncon
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

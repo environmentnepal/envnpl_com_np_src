@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/82776/when-will-the-motorway-reach-rasuwagadhi
 Slug: rasuwagadhi-road-reconstruction-timeline-uncertain-amidst-significant-flood-dama
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

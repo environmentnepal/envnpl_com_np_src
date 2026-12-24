@@ -5,7 +5,6 @@ Category: climate
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/heavy-rain-threat-shifts-to-central-eastern-nepal-as-monsoon-intensifies
 Slug: heavy-rain-threat-shifts-to-central-eastern-nepal-as-monsoon-intensifies
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/77098/this-is-the-current-situation-of-major-highways-across-the-country
 Slug: nationwide-highways-and-road-sections-blocked-due-to-heavy-rainfall-floods-and-l
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

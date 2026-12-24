@@ -5,7 +5,6 @@ Category: environment
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/10/if-we-dont-start-counting-insect-populations-we-wont-know-what-were-losing-commentary/
 Slug: if-we-dont-start-counting-insect-populations-we-wont-know-what-were-losing-comme
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

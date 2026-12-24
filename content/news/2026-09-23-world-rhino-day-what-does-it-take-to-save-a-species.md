@@ -5,7 +5,6 @@ Category: wildlife
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/short-article/2026/09/world-rhino-day-what-does-it-take-to-save-a-species/
 Slug: world-rhino-day-what-does-it-take-to-save-a-species
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

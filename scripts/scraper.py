@@ -4,10 +4,13 @@ import hashlib, json, re, sys, time
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from urllib.parse import urljoin
 import requests, yaml
 from bs4 import BeautifulSoup
+from classify import decide
 from dedupe import Deduplicator
+from snippets import clean_snippet
 
 USER_AGENT = "EnvironmentNEPAL/1.0 (aggregator; environmentnepal.com.np)"
 REQUEST_DELAY = 1.5
@@ -16,23 +19,9 @@ PROJECT_DIR = SCRIPTS_DIR.parent
 SOURCES_YAML = SCRIPTS_DIR / "sources.yaml"
 LAST_RUN_FILE = SCRIPTS_DIR / ".last_run.json"
 NEWS_DIR = PROJECT_DIR / "content" / "news"
+REVIEW_FILE = PROJECT_DIR / "data" / "review.jsonl"
+KATHMANDU = ZoneInfo("Asia/Kathmandu")
 MIN_DATE = datetime(2026, 1, 1, tzinfo=timezone.utc)
-
-# Countries/locations that make a global-outlet story Nepal/South-Asia relevant.
-NEPAL_KEYWORDS = [
-    "nepal", "kathmandu", "himalaya", "himalayan", "everest", "pokhara", "chitwan",
-    "lumbini", "bagmati", "gandaki", "koshi", "karnali", "sagarmatha", "annapurna",
-    "langtang", "mustang", "muktinath", "nepali", "south asia", "southasian",
-    "hindukush", "hindu kush", "ganges", "brahmaputra", "bengal", "bhutan", "bangladesh",
-    "sri lanka", "maldives", "pakistan", "india", "afghanistan", "maldives",
-]
-
-
-def is_nepal_relevant(article) -> bool:
-    """True if an article (title+snippet) mentions Nepal / South Asia."""
-    text = f"{article.get('title','')} {article.get('snippet','')}".lower()
-    return any(kw in text for kw in NEPAL_KEYWORDS)
-
 
 def parse_date(raw_date: str):
     """Best-effort parse of a raw date string into a datetime (or fallback to now)."""
@@ -82,21 +71,6 @@ def is_due(source, last_run):
         freq = source.get("check_frequency_hours", 12)
         return (datetime.now(timezone.utc) - last.replace(tzinfo=timezone.utc)).total_seconds() > freq * 3600
     except: return True
-
-def extract_category(title, snippet, mapping):
-    text = f"{title} {snippet}".lower()
-    for rule in mapping:
-        for kw in rule["keywords"]:
-            k = kw.lower()
-            # Word-boundary match with optional plural 's' (e.g. "tigers" -> "tiger",
-            # but "parked" does NOT match "park"). Multi-word keywords work too.
-            pat = re.escape(k) + ("s?" if not k.endswith("s") else "")
-            if re.search(rf"(?<![a-z]){pat}(?![a-z])", text):
-                return rule["category"]
-    # IMPORTANT: default must NOT be an environment category.
-    # Articles that match no keyword are likely off-topic (politics,
-    # sports, film, crime) — tag them "general" so trim_articles.sh drops them.
-    return "general"
 
 def slugify(title):
     s = re.sub(r"[^\w\s-]", "", title.lower().strip())
@@ -283,18 +257,26 @@ def create_markdown(article):
     ds = parsed.strftime("%Y-%m-%d %H:%M")
     slug = slugify(article["title"])
     img_line = f"Image: {article['image']}\n" if article.get("image") else ""
-    snippet = (article.get("snippet") or "").strip()[:200]
+    snippet = clean_snippet(article.get("snippet"), article["title"])
     # Some feeds ship an empty description or just repeat the headline; fall back
-    # to the article page's meta description so cards are never blank.
-    if len(snippet) < 40 or snippet.lower() == article["title"].strip().lower():
-        meta = _fetch_meta_description(article["url"])
-        if meta:
-            snippet = meta[:200]
-    fm = f"---\nTitle: {article['title']}\nDate: {ds}\nCategory: {article.get('category','climate')}\nSource: {article['source_name']}\nSource_URL: {article['url']}\nSlug: {slug}\n{img_line}Snippet: {snippet}\nSummary: {snippet}\n---\n"
+    # to the page description, else show the headline alone.
+    if len(snippet) < 40:
+        snippet = clean_snippet(_fetch_meta_description(article["url"]), article["title"]) or snippet
+    tag_line = f"Tags: {', '.join(article['tags'])}\n" if article.get("tags") else ""
+    fm = f"---\nTitle: {article['title']}\nDate: {ds}\nCategory: {article['category']}\n{tag_line}Source: {article['source_name']}\nSource_URL: {article['url']}\nSlug: {slug}\n{img_line}Snippet: {snippet}\nSummary: {snippet}\n---\n"
     # Summary-only storage: never write the full article body.
     full = fm + "\n"
     (NEWS_DIR / f"{article['date']}-{slug}.md").write_text(full)
     return f"{article['date']}-{slug}.md"
+
+def queue_for_review(article, reason):
+    """Unclear stories wait here for a person instead of being published."""
+    REVIEW_FILE.parent.mkdir(exist_ok=True)
+    seen = REVIEW_FILE.read_text(encoding="utf-8") if REVIEW_FILE.exists() else ""
+    if json.dumps(article["url"]) in seen: return
+    row = {"date": article["date"], "title": article["title"], "source": article["source_name"],
+           "url": article["url"], "category": article["category"], "reason": reason}
+    with REVIEW_FILE.open("a", encoding="utf-8") as f: f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 def main(dry_run=False):
     config = load_sources()
@@ -321,28 +303,18 @@ def main(dry_run=False):
             time.sleep(REQUEST_DELAY)
             written = 0
             for a in articles:
-                a["_parsed_date"] = parse_date(a.get("date_raw", ""))
+                a["_parsed_date"] = parse_date(a.get("date_raw", "")).astimezone(KATHMANDU)
                 a["date"] = a["_parsed_date"].strftime("%Y-%m-%d")
-                a["category"] = extract_category(a["title"], a["snippet"], source.get("category_mapping",[]))
-                # Relevance gate: skip off-topic articles entirely (politics, sports,
-                # film, crime) — don't even write them to disk.
-                # - env_section sources (Kathmandu Post /climate-environment/, Nepalnews,
-                #   OnlineKhabar, etc.) are pre-filtered by the site: keep everything,
-                #   defaulting unmatched titles to "environment".
-                # - General news sites (Ratopati) rely on keyword matching only; drop
-                #   "general" (no keyword hit = off-topic) and "policy" (too broad).
-                is_env_section = source.get("env_section", False)
-                if a["category"] == "general" and is_env_section:
-                    a["category"] = "environment"
-                elif a["category"] == "general":
-                    print(f"    [SKIP-offtopic] {a['title'][:60]}"); continue
-                if a["category"] == "policy" and not is_env_section:
-                    print(f"    [SKIP-policy] {a['title'][:60]}"); continue
-                # Nepal-relevance gate: global outlets only keep Nepal/South-Asia stories.
-                if source.get("global", False) and not is_nepal_relevant(a):
-                    print(f"    [SKIP-not-nepal] {a['title'][:60]}"); continue
+                d = decide(a["title"], a["snippet"], a["source_name"], a["url"])
+                a["category"], a["tags"] = d.category, d.tags
+                if d.status == "drop":
+                    print(f"    [SKIP: {d.reason}] {a['title'][:60]}"); continue
                 dup, reason = dedup.is_duplicate(a)
                 if dup: print(f"    [DUP-{reason}] {a['title'][:60]}"); continue
+                if d.status == "review":
+                    print(f"    [REVIEW: {d.reason}] {a['title'][:60]}")
+                    if not dry_run: queue_for_review(a, d.reason)
+                    continue
                 if not dry_run:
                     fname = create_markdown(a); dedup.add(a); print(f"    [NEW] {fname}")
                 else: print(f"    [DRY] {a['title'][:60]} -> {a['category']}")

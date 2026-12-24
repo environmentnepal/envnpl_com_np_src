@@ -5,7 +5,6 @@ Category: environment
 Source: Stimson
 Source_URL: https://www.stimson.org/2026/update-on-china-afghanistan-relations/
 Slug: update-on-china-afghanistan-relations
-Snippet: This monthly update highlights major events, statements, and bilateral interactions driving China’s relations with Afghanistan at a time when the Taliban sees China as a crucial partner.The postUpdate
-Summary: This monthly update highlights major events, statements, and bilateral interactions driving China’s relations with Afghanistan at a time when the Taliban sees China as a crucial partner.The postUpdate
+Snippet: This monthly update highlights major events, statements, and bilateral interactions driving China’s relations with Afghanistan at a time when the Taliban sees China as a crucial partner.
+Summary: This monthly update highlights major events, statements, and bilateral interactions driving China’s relations with Afghanistan at a time when the Taliban sees China as a crucial partner.
 ---
-

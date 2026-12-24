@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/78051/rasuwa-flood-2-deaths-confirmed-in-karnali-condition-of-168-still-unknown
 Slug: two-confirmed-dead-in-rasuwa-flood-168-still-missing
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

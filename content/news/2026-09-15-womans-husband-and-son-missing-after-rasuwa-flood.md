@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/79286/husband-and-son-missing-sarita-facing-one-pain-after-another
 Slug: womans-husband-and-son-missing-after-rasuwa-flood
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

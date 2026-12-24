@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/75433/tensions-between-india-and-bangladesh-over-ganga-jal
 Slug: india-bangladesh-ganga-water-sharing-dispute-resurfaces-as-treaty-nears-expiry
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

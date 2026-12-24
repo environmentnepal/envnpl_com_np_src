@@ -5,7 +5,6 @@ Category: climate
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/heavy-rain-alert-as-monsoon-intensifies-across-central-and-eastern-nepal
 Slug: heavy-rain-alert-as-monsoon-intensifies-across-central-and-eastern-nepal
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

@@ -5,7 +5,6 @@ Category: environment
 Source: Stimson
 Source_URL: https://www.stimson.org/2026/decoding-nepals-latest-disaster-a-multi-hazard-puzzle-in-the-budhi-gandaki-basin/
 Slug: decoding-nepals-latest-disaster-a-multi-hazard-puzzle-in-the-budhi-gandaki-basin
-Snippet: A rapid scientific assessment of Nepal’s October 2026 extreme flow event, based on remote sensing analysis and research conducted on the ground immediately following the event.The postDecoding Nepal’s
-Summary: A rapid scientific assessment of Nepal’s October 2026 extreme flow event, based on remote sensing analysis and research conducted on the ground immediately following the event.The postDecoding Nepal’s
+Snippet: A rapid scientific assessment of Nepal’s October 2026 extreme flow event, based on remote sensing analysis and research conducted on the ground immediately following the event.
+Summary: A rapid scientific assessment of Nepal’s October 2026 extreme flow event, based on remote sensing analysis and research conducted on the ground immediately following the event.
 ---
-

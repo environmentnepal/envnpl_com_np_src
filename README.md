@@ -48,9 +48,10 @@ Fetches sources, deduplicates, writes new Markdown files to `content/news/`, and
 **How it works:**
 - Each new article is written as a **summary-only** Markdown file (title, date, category, source, source URL, image, and a short snippet in frontmatter) — no article body.
 - Full publish timestamps are parsed so the feed can sort by newest and show live "time ago".
-- Sources flagged `global: true` (international outlets) are kept **only** when the story mentions Nepal / South Asia — so the feed stays Nepal-focused even as the source list broadens.
-- Env-section sources (Kathmandu Post, The Himalayan Times, Nepalnews, OnlineKhabar, etc.) are pre-filtered by the publisher and are always environment-relevant.
-- Off-topic stories (politics, sports, film, crime) are dropped before writing.
+- One shared rule set (`scripts/classify.py`) decides for every source whether a story is about Nepal and which of the seven categories it belongs to. Policy, places and the Bhote Koshi flood are tags.
+- Off-topic and non-Nepal stories are skipped. Unclear ones wait in `data/review.jsonl` instead of being published.
+- `scripts/snippets.py` cleans summaries and ends them on a full sentence or whole word (200 characters at most).
+- Tests: `pip install pytest && pytest tests`. Add a line to `tests/labels.tsv` whenever a story is sorted wrongly.
 - `scripts/fetch_content.py` and `scripts/fetch_images.py` are legacy enrichment scripts — **do not run `fetch_content.py`**, it adds full article bodies, which we no longer store.
 
 ## Deployment

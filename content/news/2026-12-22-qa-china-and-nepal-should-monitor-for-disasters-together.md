@@ -5,7 +5,6 @@ Category: disaster
 Source: Dialogue Earth
 Source_URL: https://dialogue.earth/en/climate/qa-china-and-nepal-should-monitor-for-disasters-together/
 Slug: qa-china-and-nepal-should-monitor-for-disasters-together
-Snippet: Nepalese hydrologist Binod Parajuli thinks the Himalayan countries should speed up information sharing and deepen cooperationThe postQ&A: China and Nepal should monitor for disasters togetherappeared 
-Summary: Nepalese hydrologist Binod Parajuli thinks the Himalayan countries should speed up information sharing and deepen cooperationThe postQ&A: China and Nepal should monitor for disasters togetherappeared 
+Snippet: Nepalese hydrologist Binod Parajuli thinks the Himalayan countries should speed up information sharing and deepen…
+Summary: Nepalese hydrologist Binod Parajuli thinks the Himalayan countries should speed up information sharing and deepen…
 ---
-

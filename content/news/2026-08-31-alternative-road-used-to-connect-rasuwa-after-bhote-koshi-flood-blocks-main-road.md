@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/77100/risky-journey-on-alternative-road-to-reach-rasuwa-photos
 Slug: alternative-road-used-to-connect-rasuwa-after-bhote-koshi-flood-blocks-main-road
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

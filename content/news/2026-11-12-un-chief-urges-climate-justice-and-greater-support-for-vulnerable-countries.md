@@ -9,4 +9,3 @@ Image: https://assets-api.kathmandupost.com/thumb.php?src=https://assets-cdn.kat
 Snippet: Guterres warns climate action is falling behind as Nepal presses for greater recognition of Himalayan vulnerabilities.
 Summary: Guterres warns climate action is falling behind as Nepal presses for greater recognition of Himalayan vulnerabilities.
 ---
-

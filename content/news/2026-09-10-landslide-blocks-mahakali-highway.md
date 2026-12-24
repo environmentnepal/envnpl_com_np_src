@@ -6,7 +6,6 @@ Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/66937/
 Slug: landslide-blocks-mahakali-highway
 Image: https://annapurnaexpress.prixacdn.net/media/albums/landslide_po7OZjY5jJ.jpg
-Snippet: Landslide blocks Mahakali Highway
-Summary: Landslide blocks Mahakali Highway
+Snippet:
+Summary:
 ---
-

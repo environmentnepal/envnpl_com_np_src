@@ -8,7 +8,7 @@
 {% set news = articles_page.object_list | rejectattr('category', 'equalto', 'Parks') | rejectattr('category', 'equalto', 'Books') | list if articles_page else news_all %}
 
 {# Canonical category labels for the filter bar #}
-{% set categories = ['climate', 'wildlife', 'forestry', 'water', 'pollution', 'disaster', 'policy', 'environment'] %}
+{% set categories = ['Disasters', 'Weather', 'Climate', 'Wildlife & Parks', 'Forests & Land', 'Water & Energy', 'Pollution'] %}
 
 {# Unique source list for the source dropdown (drawn from ALL news, all pages) #}
 {% set ns = namespace(seen={}, list=[]) %}
@@ -27,7 +27,7 @@
             <div class="filter-cats">
                 <button class="filter-btn active" data-cat="all">All</button>
                 {% for cat in categories %}
-                <button class="filter-btn" data-cat="{{ cat }}">{{ cat|capitalize }}</button>
+                <button class="filter-btn" data-cat="{{ cat|lower|e }}">{{ cat|e }}</button>
                 {% endfor %}
             </div>
             <div class="filter-source">
@@ -64,7 +64,7 @@
                             <span class="news-dot">·</span>
                             {% if a.source_url %}<span class="news-external">view source</span>{% endif %}
                             <span class="news-dot">·</span>
-                            <span class="news-cat">{{ a.category|capitalize }}</span>
+                            <span class="news-cat">{{ a.category|e }}</span>
                             <span class="news-dot">·</span>
                             <time class="news-time" datetime="{{ a.date|strftime('%Y-%m-%dT%H:%M:%S%z') }}">{{ a.date|strftime('%d %B %Y') }}</time>
                         </p>
@@ -109,7 +109,7 @@
             card.style.display = show ? '' : 'none';
             if (show) shown++;
         });
-        countEl.textContent = shown + ' story' + (shown === 1 ? '' : 's');
+        countEl.textContent = shown + (shown === 1 ? ' story' : ' stories');
     }
 
     document.getElementById('filter-bar').addEventListener('click', function (e) {

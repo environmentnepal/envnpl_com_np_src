@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/77091/the-tragedy-inside-the-tunnel-the-horrific-experience-of-a-worker-who-survived-death
 Slug: survivors-recount-ordeal-after-devastating-flood-in-nepal
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

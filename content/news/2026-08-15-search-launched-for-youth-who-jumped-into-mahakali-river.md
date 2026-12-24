@@ -5,7 +5,6 @@ Category: water
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/nepal/search-launched-for-youth-who-jumped-into-mahakali-river
 Slug: search-launched-for-youth-who-jumped-into-mahakali-river
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

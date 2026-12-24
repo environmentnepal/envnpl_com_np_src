@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/76946/family-searching-for-relatives-missing-in-floods-at-hospital
 Slug: flood-and-landslide-devastation-families-search-hospitals-for-missing-loved-ones
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

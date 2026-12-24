@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/76919/relief-in-bidur-chaos-in-rasuwa
 Slug: rasuwa-flood-washes-away-betrawati-bridge-isolating-district
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

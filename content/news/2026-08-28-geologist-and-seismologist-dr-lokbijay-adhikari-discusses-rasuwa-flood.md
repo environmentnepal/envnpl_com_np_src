@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/76932/the-rasuwa-flood-is-an-extraordinary-disaster-in-the-himalayan-region-but-the-signs-were-there-already
 Slug: geologist-and-seismologist-dr-lokbijay-adhikari-discusses-rasuwa-flood
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

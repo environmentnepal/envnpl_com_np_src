@@ -5,7 +5,6 @@ Category: water
 Source: Stimson
 Source_URL: https://www.stimson.org/2026/a-cascading-disaster-on-the-china-nepal-border-what-to-know-about-the-august-2026-rasuwa-flood/
 Slug: a-cascading-disaster-on-the-chinanepal-border-what-to-know-about-the-august-2026
-Snippet: The recent tragic transboundary disaster that hit Nepal and China on August 26th wasn’t a single flood event – it was a cascade of different mountain hazards, with critical importance for how we think
-Summary: The recent tragic transboundary disaster that hit Nepal and China on August 26th wasn’t a single flood event – it was a cascade of different mountain hazards, with critical importance for how we think
+Snippet: The recent tragic transboundary disaster that hit Nepal and China on August 26th wasn’t a single flood event – it was a cascade of different mountain hazards, with critical importance for how we…
+Summary: The recent tragic transboundary disaster that hit Nepal and China on August 26th wasn’t a single flood event – it was a cascade of different mountain hazards, with critical importance for how we…
 ---
-

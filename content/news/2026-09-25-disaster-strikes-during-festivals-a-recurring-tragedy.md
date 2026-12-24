@@ -5,7 +5,6 @@ Category: disaster
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/80743/the-main-festival-has-been-turning-tragic-in-recent-years
 Slug: disaster-strikes-during-festivals-a-recurring-tragedy
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

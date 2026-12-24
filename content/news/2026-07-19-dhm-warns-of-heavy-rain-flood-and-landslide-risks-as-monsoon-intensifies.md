@@ -5,7 +5,6 @@ Category: climate
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/dhm-warns-of-heavy-rain-flood-and-landslide-risks-as-monsoon-intensifies
 Slug: dhm-warns-of-heavy-rain-flood-and-landslide-risks-as-monsoon-intensifies
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

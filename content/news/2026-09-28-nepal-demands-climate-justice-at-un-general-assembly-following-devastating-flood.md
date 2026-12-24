@@ -5,7 +5,6 @@ Category: climate
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/81343/continue-to-sing-the-praises-of-climate-justice-or-withdraw-from-international-agreements
 Slug: nepal-demands-climate-justice-at-un-general-assembly-following-devastating-flood
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

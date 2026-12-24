@@ -5,7 +5,6 @@ Category: disaster
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/world/update-magnitude-77-earthquake-strikes-off-indonesias-coast-killing-at-least-38-and-toppling-buildings
 Slug: update-magnitude-77-earthquake-strikes-off-indonesias-coast-killing-at-least-38
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

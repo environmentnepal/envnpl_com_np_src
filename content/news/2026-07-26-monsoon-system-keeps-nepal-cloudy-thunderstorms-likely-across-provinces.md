@@ -5,7 +5,6 @@ Category: climate
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/monsoon-system-keeps-nepal-cloudy-thunderstorms-likely-across-provinces
 Slug: monsoon-system-keeps-nepal-cloudy-thunderstorms-likely-across-provinces
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

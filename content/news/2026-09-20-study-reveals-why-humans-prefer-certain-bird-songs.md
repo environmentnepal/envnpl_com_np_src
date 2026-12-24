@@ -5,7 +5,6 @@ Category: wildlife
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/79999/why-do-people-find-the-chirping-of-birds-fascinating
 Slug: study-reveals-why-humans-prefer-certain-bird-songs
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

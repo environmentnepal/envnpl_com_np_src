@@ -5,7 +5,6 @@ Category: environment
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/09/two-decades-on-nepals-conservationists-search-for-new-dream-generation/
 Slug: two-decades-on-nepals-conservationists-search-for-new-dream-generation
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

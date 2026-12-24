@@ -68,7 +68,7 @@ if [ "$KEEP_COUNT" -lt 8 ] && [ -n "$RATOPATI_FILES" ]; then
     TITLE=$(grep "^Title:" "$file" | head -1 | sed 's/^Title: //')
     # Only keep Ratopati if clearly environment-related (real env categories only —
     # "general" = no keyword matched (off-topic), "policy" = too broad on a news site)
-    if [ "$CATEGORY" = "climate" ] || [ "$CATEGORY" = "wildlife" ] || [ "$CATEGORY" = "forestry" ] || [ "$CATEGORY" = "water" ] || [ "$CATEGORY" = "pollution" ] || [ "$CATEGORY" = "disaster" ] || [ "$CATEGORY" = "conservation" ]; then
+    if [ -n "$CATEGORY" ]; then
       KEEP_FILES="$KEEP_FILES $file"
       KEEP_COUNT=$((KEEP_COUNT + 1))
       echo "[TRIM] KEEP (Ratopati-env): $(basename "$file")"

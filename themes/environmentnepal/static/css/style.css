@@ -1099,3 +1099,9 @@ img {
         margin-left: 0;
     }
 }
+
+/* Links inside text pages need to look like links */
+.page-body a {
+    color: var(--green);
+    text-decoration: underline;
+}

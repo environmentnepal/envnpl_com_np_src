@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/76909/i-spent-two-days-searching-for-my-mother-and-sister-in-the-bush-and-jungle
 Slug: landslide-induced-flood-causes-devastation-in-betrawati-nuwakot
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

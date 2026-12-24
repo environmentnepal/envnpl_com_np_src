@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/78032/the-one-who-gave-life-took-life-away
 Slug: devastating-flood-washes-away-homes-and-lives-in-nepal
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/77383/live-updates-eighth-day-of-devastating-floods-search-and-rescue-continues-risk-remains
 Slug: devastating-flood-1005-dead-3916-missing-after-eight-days
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

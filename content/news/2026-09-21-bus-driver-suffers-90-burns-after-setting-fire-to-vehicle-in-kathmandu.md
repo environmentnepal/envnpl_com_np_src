@@ -5,7 +5,6 @@ Category: disaster
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/80203/bus-arsonist-dawa-suffers-90-percent-burns-condition-critical
 Slug: bus-driver-suffers-90-burns-after-setting-fire-to-vehicle-in-kathmandu
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

@@ -6,7 +6,6 @@ Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/69534/
 Slug: iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-flo
 Image: https://annapurnaexpress.prixacdn.net/media/albums/Bhotekoshi_flood_APHroB0m4g.jpeg
-Snippet: International Atomic Energy Agency (IAEA) experts have been in Nepal last week to collect water samples and assess how flash floods earlier this year
-Summary: International Atomic Energy Agency (IAEA) experts have been in Nepal last week to collect water samples and assess how flash floods earlier this year
+Snippet: International Atomic Energy Agency (IAEA) experts have been in Nepal last week to collect water samples and assess how flash floods earlier this…
+Summary: International Atomic Energy Agency (IAEA) experts have been in Nepal last week to collect water samples and assess how flash floods earlier this…
 ---
-

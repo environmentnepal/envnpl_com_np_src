@@ -8,4 +8,3 @@ Slug: bhoteskoshi-flood
 Snippet: A journey to the northern face of the mountain offers a closer look at the possible origin of the disaster and raises questions about Nepal’s disaster preparedness and response.
 Summary: A journey to the northern face of the mountain offers a closer look at the possible origin of the disaster and raises questions about Nepal’s disaster preparedness and response.
 ---
-

@@ -9,4 +9,3 @@ Image: https://assets-api.kathmandupost.com/thumb.php?src=https://assets-cdn.kat
 Snippet: Poaching and illegal trade in Asia, energy infrastructure in Africa, and invasive species on islands threaten birds worldwide as human activity affects 45 percent of species.
 Summary: Poaching and illegal trade in Asia, energy infrastructure in Africa, and invasive species on islands threaten birds worldwide as human activity affects 45 percent of species.
 ---
-

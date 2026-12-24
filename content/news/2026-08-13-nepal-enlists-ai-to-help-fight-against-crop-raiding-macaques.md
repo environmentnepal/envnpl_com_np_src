@@ -5,7 +5,6 @@ Category: environment
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/short-article/2026/08/nepal-enlists-ai-to-help-fight-against-crop-raiding-macaques/
 Slug: nepal-enlists-ai-to-help-fight-against-crop-raiding-macaques
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

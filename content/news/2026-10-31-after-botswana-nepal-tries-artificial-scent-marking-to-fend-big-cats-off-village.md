@@ -5,7 +5,6 @@ Category: environment
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/10/after-botswana-nepal-tries-artificial-scent-marking-to-fend-big-cats-off-villages/
 Slug: after-botswana-nepal-tries-artificial-scent-marking-to-fend-big-cats-off-village
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

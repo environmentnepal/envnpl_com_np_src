@@ -9,4 +9,3 @@ Image: https://assets-api.kathmandupost.com/thumb.php?src=https://assets-cdn.kat
 Snippet: The proposal calls for a dedicated programme on mountain regions and climate change, with the issue set to become a regular item on future COP agendas.
 Summary: The proposal calls for a dedicated programme on mountain regions and climate change, with the issue set to become a regular item on future COP agendas.
 ---
-

@@ -6,7 +6,6 @@ Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/nepalgunj-bhairahawa-face-36c-heat-as-monsoon-rain-sweeps-country
 Slug: nepalgunj-bhairahawa-face-36c-heat-as-monsoon-rain-sweeps-country
 Image: https://cdnx.premiumread.com/?url=https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/08/19/50487.png&w=400&q=100&f=webp
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

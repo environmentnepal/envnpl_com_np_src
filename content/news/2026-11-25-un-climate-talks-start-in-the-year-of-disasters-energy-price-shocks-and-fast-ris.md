@@ -9,4 +9,3 @@ Image: https://cdnx.premiumread.com/?url=https://thehimalayantimes.com/thehimala
 Snippet: Three stories about climate change are playing out like popular movie genres as United Nations climate negotiations begin in Antalya, Turkey.
 Summary: Three stories about climate change are playing out like popular movie genres as United Nations climate negotiations begin in Antalya, Turkey.
 ---
-

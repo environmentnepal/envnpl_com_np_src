@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/77687/ramesh-has-not-returned-after-8-days-father-gave-dna-sample
 Slug: man-missing-in-rasuwa-flood-family-hopes-for-news
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

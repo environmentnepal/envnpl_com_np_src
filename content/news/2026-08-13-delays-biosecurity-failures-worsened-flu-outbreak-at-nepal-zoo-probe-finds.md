@@ -5,7 +5,6 @@ Category: environment
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/08/delays-biosecurity-failures-worsened-flu-outbreak-at-nepal-zoo-probe-finds/
 Slug: delays-biosecurity-failures-worsened-flu-outbreak-at-nepal-zoo-probe-finds
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

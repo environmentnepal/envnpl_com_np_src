@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/76657/all-party-meeting-agrees-to-form-parliamentary-committee
 Slug: major-political-parties-agree-to-form-parliamentary-committee-for-flood-disaster
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

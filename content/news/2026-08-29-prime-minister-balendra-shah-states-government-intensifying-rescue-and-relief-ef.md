@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/76945/prime-minister-says-279-people-trapped-in-various-projects-have-been-rescued
 Slug: prime-minister-balendra-shah-states-government-intensifying-rescue-and-relief-ef
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

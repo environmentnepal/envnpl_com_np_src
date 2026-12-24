@@ -5,7 +5,6 @@ Category: climate
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/65150/
 Slug: delayed-monsoon-raises-disaster-concerns
-Snippet: Delayed monsoon raises disaster concerns
-Summary: Delayed monsoon raises disaster concerns
+Snippet:
+Summary:
 ---
-

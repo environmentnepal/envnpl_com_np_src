@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/77290/the-relevant-company-was-also-involved-in-the-search-for-workers-trapped-in-the-tunnel
 Slug: companies-to-participate-in-flood-affected-hydropower-project-rescue-efforts
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

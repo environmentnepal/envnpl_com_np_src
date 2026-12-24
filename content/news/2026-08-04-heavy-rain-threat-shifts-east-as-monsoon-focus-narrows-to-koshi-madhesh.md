@@ -5,7 +5,6 @@ Category: climate
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/heavy-rain-threat-shifts-east-as-monsoon-focus-narrows-to-koshi-madhesh
 Slug: heavy-rain-threat-shifts-east-as-monsoon-focus-narrows-to-koshi-madhesh
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

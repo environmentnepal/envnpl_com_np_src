@@ -9,7 +9,7 @@ EnvironmentNEPAL aggregates news headlines and brief snippets from publicly avai
 
 If you believe content on this site infringes your copyright, please send a DMCA takedown notice to:
 
-**Email:** dmca@environmentnepal.com.np
+**Email:** info@environmentnepal.com.np
 
 Your notice must include:
 1. Identification of the copyrighted work claimed to be infringed

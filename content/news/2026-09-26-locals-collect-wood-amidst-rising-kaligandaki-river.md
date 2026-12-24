@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/81027/firewood-collection-at-risk-in-the-swollen-kaligandaki
 Slug: locals-collect-wood-amidst-rising-kaligandaki-river
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

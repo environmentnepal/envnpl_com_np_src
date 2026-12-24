@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/78562/ramesh-who-reassured-his-family-by-telling-them-about-his-future-plans-disappears-in-the-flood
 Slug: rasuwa-flood-rameshraj-joshi-missing-after-two-weeks
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-

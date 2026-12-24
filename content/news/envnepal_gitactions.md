@@ -5,7 +5,7 @@ Category: Policy
 Tags: nepal, environment
 Slug: envnepal_gitactions
 Author: environmentnepal
-Status: published
+Status: hidden
 Summary: If you’re following along, expect more updates in the coming weeks. With this streamlined workflow, the road ahead looks promising for environmentnepal.com.np. Have ideas or suggestions? Let us know—we’d love to hear from you!
 
 If you’re following along, expect more updates in the coming weeks. With this streamlined workflow, the road ahead looks promising for environmentnepal.com.np. Have ideas or suggestions? Let us know—we’d love to hear from you!

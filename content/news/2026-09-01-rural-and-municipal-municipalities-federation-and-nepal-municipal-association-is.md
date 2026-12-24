@@ -5,7 +5,6 @@ Category: water
 Source: Ratopati English
 Source_URL: https://english.ratopati.com/story/77286/joint-appeal-with-eight-point-demands-to-the-government-for-crisis-management-after-devastating-floods
 Slug: rural-and-municipal-municipalities-federation-and-nepal-municipal-association-is
-Snippet: 
-Summary: 
+Snippet:
+Summary:
 ---
-
