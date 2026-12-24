@@ -63,12 +63,24 @@ def choose(paths):
     return keep
 
 
+def drive_responds():
+    """The project sits on an external drive that sometimes stalls. Test it in a process we can give up on."""
+    probe = subprocess.Popen(["ls", str(NEWS)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        return probe.wait(timeout=20) == 0
+    except subprocess.TimeoutExpired:
+        return False
+
+
 def main(push):
-    if run("git", "branch", "--show-current").stdout.strip() != "main":
+    if not drive_responds():
+        stop("the drive holding the site is not responding. Replug it or restart the Mac.")
+    if run("git", "branch", "--show-current", timeout=30).stdout.strip() != "main":
         stop("this folder is not on the main branch.")
-    if run("git", "status", "--porcelain").stdout.strip():
-        stop("there are unsaved changes in this folder. Someone needs to look at them first.")
-    pulled = run("git", "pull", "--ff-only")
+    changes = run("git", "status", "--porcelain", timeout=60).stdout.strip()
+    if changes:
+        stop(f"there are unsaved or extra files in this folder. Someone needs to look at them first:\n{changes[:500]}")
+    pulled = run("git", "pull", "--ff-only", timeout=120)
     if pulled.returncode:
         stop(f"could not get the latest version from GitHub: {pulled.stderr.strip()[-300:]}")
 
@@ -150,4 +162,9 @@ def main(push):
 
 
 if __name__ == "__main__":
-    main("--push" in sys.argv[1:])
+    try:
+        main("--push" in sys.argv[1:])
+    except subprocess.TimeoutExpired as e:
+        stop(f"a step took too long: {' '.join(map(str, e.cmd))[:120]}")
+    except Exception as e:  # the agent needs a STOPPED line, not a traceback
+        stop(f"unexpected error: {type(e).__name__}: {e}")

@@ -68,7 +68,7 @@ FOREIGN = (r"indian?s?|delhi|mumbai|kolkata|kashmir\w*|china|chinese|pakistan\w*
            r"indonesia\w*|romania|greek|bolivia|brazil|chile\w*|serbian?|europe\w*|eu|us|britain\w*|cairo|egypt|peru\w*|patagonia|indiana|"
            r"botswana|germany|danube|pacific|southern hemisphere|indian ocean|new york")
 OFF_TOPIC = (r"weekly photo|daily news briefing|newsletter|member updates|suicide|jumped into|electric car catches fire|setting fire to vehicle|"
-             r"catches fire|defen[cs]e priorities|octopuses|banking")
+             r"catches fire|defen[cs]e priorities|octopuses|banking|body temperature")
 WORLD = r"un|global|world"
 LOCAL = r"nationwide|buffer zones?|government|provinces?|municipality"
 POLICY = r"polic(y|ies)|laws?|ordinance|government|ministry|minister|parliament\w*|committee|treaty|regulations?|tax|budget|buffer zones?"
