@@ -1,7 +1,7 @@
 ---
 Title: ‘The world needs to pay attention’: Nepalis and Tibetans in New York City respond to the Himalayan disaster
 Date: 2026-08-29 13:43
-Category: disaster
+Category: Disasters
 Source: The Guardian Environment
 Source_URL: https://www.theguardian.com/world/2026/aug/29/new-york-nepal-tibet-disaster
 Slug: the-world-needs-to-pay-attention-nepalis-and-tibetans-in-new-york-city-respond-t

@@ -1,7 +1,7 @@
 ---
 Title: Heavy rain likely in four provinces as monsoon stays active
 Date: 2026-10-08 22:17
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/heavy-rain-likely-in-four-provinces-as-monsoon-stays-active
 Slug: heavy-rain-likely-in-four-provinces-as-monsoon-stays-active

@@ -1,7 +1,7 @@
 ---
 Title: Heavy rain forecast in four provinces as monsoon remains active
 Date: 2026-09-05 03:06
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/heavy-rain-forecast-in-four-provinces-as-monsoon-remains-active
 Slug: heavy-rain-forecast-in-four-provinces-as-monsoon-remains-active

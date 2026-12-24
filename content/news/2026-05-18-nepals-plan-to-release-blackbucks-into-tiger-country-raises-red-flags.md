@@ -1,7 +1,7 @@
 ---
 Title: Nepal’s plan to release blackbucks into tiger country raises red flags
 Date: 2026-05-18
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/05/nepals-plan-to-release-blackbucks-into-tiger-country-raises-red-flags/
 Slug: nepals-plan-to-release-blackbucks-into-tiger-country-raises-red-flags

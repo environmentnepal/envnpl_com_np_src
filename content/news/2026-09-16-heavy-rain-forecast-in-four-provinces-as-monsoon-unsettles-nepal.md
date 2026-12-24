@@ -1,7 +1,7 @@
 ---
 Title: Heavy rain forecast in four provinces as monsoon unsettles Nepal
 Date: 2026-09-16 09:28
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/heavy-rain-forecast-in-four-provinces-as-monsoon-unsettles-nepal
 Slug: heavy-rain-forecast-in-four-provinces-as-monsoon-unsettles-nepal

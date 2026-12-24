@@ -1,7 +1,7 @@
 ---
 Title: IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods
 Date: 2026-12-14 00:00
-Category: water
+Category: Water & Energy
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/69534/
 Slug: iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-flo

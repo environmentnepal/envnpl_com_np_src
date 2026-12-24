@@ -1,7 +1,7 @@
 ---
 Title: New draft deal aims to avert collapse of talks at climate summit
 Date: 2026-11-24 00:00
-Category: climate
+Category: Climate
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/68967/
 Slug: new-draft-deal-aims-to-avert-collapse-of-talks-at-climate-summit

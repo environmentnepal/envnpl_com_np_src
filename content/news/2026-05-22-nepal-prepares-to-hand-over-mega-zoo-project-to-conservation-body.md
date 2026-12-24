@@ -1,7 +1,7 @@
 ---
 Title: Nepal prepares to hand over mega zoo project to conservation body
 Date: 2026-05-22
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/05/nepal-prepares-to-hand-over-mega-zoo-project-to-conservation-body/
 Slug: nepal-prepares-to-hand-over-mega-zoo-project-to-conservation-body

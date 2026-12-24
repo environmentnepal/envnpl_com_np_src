@@ -1,7 +1,7 @@
 ---
 Title: Panchakund's five ponds merge as Himalayan lake changes rapidly
 Date: 2026-09-16 09:28
-Category: water
+Category: Water & Energy
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/panchakunds-five-ponds-merge-as-himalayan-lake-changes-rapidly
 Slug: panchakunds-five-ponds-merge-as-himalayan-lake-changes-rapidly

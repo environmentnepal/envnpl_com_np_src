@@ -1,7 +1,7 @@
 ---
 Title: ‘Tsunami from the sky:’ floods leave trail of devastation in Nepal and Tibet - The Latest
 Date: 2026-08-27 16:47
-Category: water
+Category: Disasters
 Source: The Guardian Environment
 Source_URL: https://www.theguardian.com/news/video/2026/aug/27/tsunami-from-the-sky-nepal-tibet-flash-floods-leave-trail-of-devastation-the-latest
 Slug: tsunami-from-the-sky-floods-leave-trail-of-devastation-in-nepal-and-tibet-the-la

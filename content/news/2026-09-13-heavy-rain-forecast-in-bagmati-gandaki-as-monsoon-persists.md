@@ -1,7 +1,7 @@
 ---
 Title: Heavy rain forecast in Bagmati, Gandaki as monsoon persists
 Date: 2026-09-13 21:24
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/heavy-rain-forecast-in-bagmati-gandaki-as-monsoon-persists
 Slug: heavy-rain-forecast-in-bagmati-gandaki-as-monsoon-persists

@@ -1,7 +1,7 @@
 ---
 Title: Nepal launches $49.94 million project to reduce glacial lake flood risks
 Date: 2026-12-09 07:30
-Category: water
+Category: Disasters
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/nepal-launches-4994-million-project-to-reduce-glacial-lake-flood-risks
 Slug: nepal-launches-4994-million-project-to-reduce-glacial-lake-flood-risks

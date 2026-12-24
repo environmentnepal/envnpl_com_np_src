@@ -1,7 +1,7 @@
 ---
 Title: Community more crucial than snow leopard counting: Interview with Rodney Jackson
 Date: 2026-06-22
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/06/community-more-crucial-than-snow-leopard-counting-interview-with-rodney-jackson/
 Slug: community-more-crucial-than-snow-leopard-counting-interview-with-rodney-jackson

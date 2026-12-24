@@ -1,7 +1,7 @@
 ---
 Title: World Bank watchdog looks into Nepal cable car project amid Indigenous outcry
 Date: 2026-01-23
-Category: wildlife
+Category: Forests & Land
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/01/world-bank-watchdog-looks-into-nepal-cable-car-project-amid-indigenous-outcry/
 Slug: world-bank-watchdog-looks-into-nepal-cable-car-project-amid-indigenous-outcry

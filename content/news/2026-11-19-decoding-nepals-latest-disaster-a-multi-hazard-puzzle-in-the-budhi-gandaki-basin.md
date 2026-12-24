@@ -1,7 +1,7 @@
 ---
 Title: Decoding Nepal’s Latest Disaster: A Multi-Hazard Puzzle in the Budhi Gandaki Basin
 Date: 2026-11-19 20:04
-Category: environment
+Category: Disasters
 Source: Stimson
 Source_URL: https://www.stimson.org/2026/decoding-nepals-latest-disaster-a-multi-hazard-puzzle-in-the-budhi-gandaki-basin/
 Slug: decoding-nepals-latest-disaster-a-multi-hazard-puzzle-in-the-budhi-gandaki-basin

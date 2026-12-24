@@ -1,7 +1,7 @@
 ---
 Title: Mountain agenda made COP31’s final draft. The deal didn’t
 Date: 2026-11-29 00:00
-Category: climate
+Category: Climate
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/69146/
 Slug: mountain-agenda-made-cop31s-final-draft-the-deal-didnt

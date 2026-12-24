@@ -1,7 +1,7 @@
 ---
 Title: Nepal signs major carbon deal but community access remains challenging
 Date: 2026-02-26
-Category: wildlife
+Category: Climate
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/02/nepal-signs-major-carbon-deal-but-community-access-remains-challenging/
 Slug: nepal-signs-major-carbon-deal-but-community-access-remains-challenging

@@ -1,7 +1,7 @@
 ---
 Title: The Patagonia town where Nepal’s deadly glacier flood could be repeated – and what they’ve learned
 Date: 2026-09-22 13:00
-Category: climate
+Category: Disasters
 Source: The Guardian Environment
 Source_URL: https://www.theguardian.com/global-development/2026/sep/22/the-patagonia-town-where-nepals-deadly-glacier-flood-could-be-repeated-and-what-theyve-learned
 Slug: the-patagonia-town-where-nepals-deadly-glacier-flood-could-be-repeated-and-what

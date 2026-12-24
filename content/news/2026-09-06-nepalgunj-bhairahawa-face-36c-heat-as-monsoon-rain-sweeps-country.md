@@ -1,7 +1,7 @@
 ---
 Title: Nepalgunj, Bhairahawa face 36°C heat as monsoon rain sweeps country
 Date: 2026-09-06 09:09
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/nepalgunj-bhairahawa-face-36c-heat-as-monsoon-rain-sweeps-country
 Slug: nepalgunj-bhairahawa-face-36c-heat-as-monsoon-rain-sweeps-country

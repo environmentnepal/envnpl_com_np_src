@@ -1,7 +1,7 @@
 ---
 Title: Is South Asia becoming inhospitable for migratory birds?
 Date: 2026-01-21
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/01/is-south-asia-becoming-inhospitable-for-migratory-birds/
 Slug: is-south-asia-becoming-inhospitable-for-migratory-birds

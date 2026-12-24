@@ -1,7 +1,7 @@
 ---
 Title: As Nepal celebrates the crow, urban sprawl and waste drive strain
 Date: 2026-11-21 18:56
-Category: pollution
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/short-article/2026/11/as-nepal-celebrates-the-crow-urban-sprawl-and-waste-drive-strain/
 Slug: as-nepal-celebrates-the-crow-urban-sprawl-and-waste-drive-strain

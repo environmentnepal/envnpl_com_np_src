@@ -1,7 +1,7 @@
 ---
 Title: Q&A: What can – and cannot – be said about global warming’s role in the 2026 Himalayan floods
 Date: 2026-09-08 16:03
-Category: climate
+Category: Climate
 Source: Carbon Brief
 Source_URL: https://www.carbonbrief.org/qa-what-can-and-cannot-be-said-about-global-warmings-role-in-the-2026-himalayan-floods
 Slug: qa-what-can-and-cannot-be-said-about-global-warmings-role-in-the-2026-himalayan

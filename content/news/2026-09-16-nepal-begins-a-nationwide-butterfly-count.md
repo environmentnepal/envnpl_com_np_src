@@ -1,7 +1,7 @@
 ---
 Title: Nepal begins a nationwide butterfly count
 Date: 2026-09-16 00:00
-Category: environment
+Category: Wildlife & Parks
 Source: Kathmandu Post
 Source_URL: https://kathmandupost.com/climate-environment/2026/09/16/nepal-begins-a-nationwide-butterfly-count
 Slug: nepal-begins-a-nationwide-butterfly-count

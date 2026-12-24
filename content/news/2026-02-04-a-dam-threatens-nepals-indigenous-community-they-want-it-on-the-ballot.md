@@ -1,7 +1,7 @@
 ---
 Title: A dam threatens Nepal’s Indigenous community; they want it on the ballot
 Date: 2026-02-04
-Category: wildlife
+Category: Water & Energy
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/02/a-dam-threatens-nepals-indigenous-community-they-want-it-on-the-ballot/
 Slug: a-dam-threatens-nepals-indigenous-community-they-want-it-on-the-ballot

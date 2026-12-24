@@ -1,7 +1,7 @@
 ---
 Title: Protecting Nepal's natural capital
 Date: 2026-06-05
-Category: forestry
+Category: Forests & Land
 Source: Nepali Times
 Source_URL: https://nepalitimes.com/news/protecting-nepals-natural-capital
 Slug: protecting-nepals-natural-capital

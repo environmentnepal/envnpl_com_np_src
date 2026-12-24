@@ -1,7 +1,7 @@
 ---
 Title: Nepal’s community forests sit on unsold timber
 Date: 2026-02-10
-Category: wildlife
+Category: Forests & Land
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/02/nepals-community-forests-sit-on-unsold-timber/
 Slug: nepals-community-forests-sit-on-unsold-timber

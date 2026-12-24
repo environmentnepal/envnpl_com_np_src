@@ -1,7 +1,7 @@
 ---
 Title: Nepal’s infrastructure risks wildlife habitats beyond protected areas, study warns
 Date: 2026-05-27
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/05/nepals-infrastructure-risks-wildlife-habitats-beyond-protected-areas-study-warns/
 Slug: nepals-infrastructure-risks-wildlife-habitats-beyond-protected-areas-study-warns

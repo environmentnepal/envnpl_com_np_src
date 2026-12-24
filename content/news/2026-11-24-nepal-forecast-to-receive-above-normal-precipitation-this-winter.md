@@ -1,7 +1,7 @@
 ---
 Title: Nepal forecast to receive above-normal precipitation this winter
 Date: 2026-11-24 00:00
-Category: environment
+Category: Weather
 Source: Kathmandu Post
 Source_URL: https://kathmandupost.com/climate-environment/2026/11/24/nepal-forecast-to-receive-above-normal-precipitation-this-winter
 Slug: nepal-forecast-to-receive-above-normal-precipitation-this-winter

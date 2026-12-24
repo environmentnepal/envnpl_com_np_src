@@ -1,7 +1,7 @@
 ---
 Title: Peaks that overshadow people
 Date: 2026-05-27
-Category: climate
+Category: Climate
 Source: Nepali Times
 Source_URL: https://nepalitimes.com/news/peaks-that-overshadow-people
 Slug: peaks-that-overshadow-people

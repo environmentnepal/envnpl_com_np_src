@@ -1,7 +1,7 @@
 ---
 Title: Monsoon keeps Nepal under rain alert as trough shifts north
 Date: 2026-09-15 03:26
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/monsoon-keeps-nepal-under-rain-alert-as-trough-shifts-north
 Slug: monsoon-keeps-nepal-under-rain-alert-as-trough-shifts-north

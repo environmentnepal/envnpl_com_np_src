@@ -1,7 +1,7 @@
 ---
 Title: Monsoon brings rain to hills, Terai heat climbs to 36°C
 Date: 2026-09-18 21:33
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/monsoon-brings-rain-to-hills-terai-heat-climbs-to-36c
 Slug: monsoon-brings-rain-to-hills-terai-heat-climbs-to-36c

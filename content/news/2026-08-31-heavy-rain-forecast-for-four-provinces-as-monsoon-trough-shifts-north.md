@@ -1,7 +1,7 @@
 ---
 Title: Heavy rain forecast for four provinces as monsoon trough shifts north
 Date: 2026-08-31 02:54
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/heavy-rain-forecast-for-four-provinces-as-monsoon-trough-shifts-north
 Slug: heavy-rain-forecast-for-four-provinces-as-monsoon-trough-shifts-north

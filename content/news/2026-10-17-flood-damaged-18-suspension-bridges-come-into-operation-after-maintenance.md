@@ -1,7 +1,7 @@
 ---
 Title: Flood-damaged 18 suspension bridges come into operation after maintenance
 Date: 2026-10-17 00:00
-Category: water
+Category: Disasters
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/67968/
 Slug: flood-damaged-18-suspension-bridges-come-into-operation-after-maintenance

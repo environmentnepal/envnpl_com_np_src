@@ -1,7 +1,7 @@
 ---
 Title: WWF Nepal marks 33 years, launches new strategic plan
 Date: 2026-05-19
-Category: climate
+Category: Wildlife & Parks
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/wwf-nepal-marks-33-years-launches-new-strategic-plan
 Slug: wwf-nepal-marks-33-years-launches-new-strategic-plan

@@ -1,7 +1,7 @@
 ---
 Title: Bangladesh sought more energy from Nepal, but floods have halted exports
 Date: 2026-09-03 07:00
-Category: water
+Category: Water & Energy
 Source: Dialogue Earth
 Source_URL: https://dialogue.earth/en/energy/bangladesh-wants-nepals-power-but-india-holds-the-key/
 Slug: bangladesh-sought-more-energy-from-nepal-but-floods-have-halted-exports

@@ -1,7 +1,7 @@
 ---
 Title: World Snow Leopard Day: Community action and new science foster coexistence with humans
 Date: 2026-10-23 23:18
-Category: environment
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/short-article/2026/10/world-snow-leopard-day-community-action-and-new-science-foster-coexistence-with-humans/
 Slug: world-snow-leopard-day-community-action-and-new-science-foster-coexistence-with

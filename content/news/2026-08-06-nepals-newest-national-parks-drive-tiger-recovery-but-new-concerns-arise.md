@@ -1,7 +1,7 @@
 ---
 Title: Nepal’s newest national parks drive tiger recovery, but new concerns arise
 Date: 2026-08-06
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/08/nepals-newest-national-parks-drive-tiger-recovery-but-new-concerns-arise/
 Slug: nepals-newest-national-parks-drive-tiger-recovery-but-new-concerns-arise

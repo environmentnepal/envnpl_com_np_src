@@ -1,7 +1,7 @@
 ---
 Title: Tibetan glacial lake drainage triggered deadly flood in Nepal, climate body says
 Date: 2025-07-10
-Category: climate
+Category: Disasters
 Source: Kathmandu Post
 Source_URL: https://kathmandupost.com/climate-environment/2025/07/10/tibetan-glacial-lake-drainage-triggered-deadly-flood-in-nepal-climate-body-says
 Slug: tibetan-glacial-lake-drainage-triggered-deadly-flood-in-nepal-climate-body-says

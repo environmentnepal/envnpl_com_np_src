@@ -1,7 +1,7 @@
 ---
 Title: Will it be AI or the climate crisis that ends humanity? We can make it neither | Adam McKay and Philip Eubanks
 Date: 2026-10-28 12:00
-Category: climate
+Category: Climate
 Source: The Guardian Environment
 Source_URL: https://www.theguardian.com/commentisfree/2026/oct/28/ai-climate-crisis-humanity
 Slug: will-it-be-ai-or-the-climate-crisis-that-ends-humanity-we-can-make-it-neither-ad

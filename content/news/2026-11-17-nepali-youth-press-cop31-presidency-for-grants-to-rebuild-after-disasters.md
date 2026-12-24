@@ -1,7 +1,7 @@
 ---
 Title: Nepali youth press COP31 presidency for grants to rebuild after disasters
 Date: 2026-11-17 00:00
-Category: disaster
+Category: Climate
 Source: Kathmandu Post
 Source_URL: https://kathmandupost.com/climate-environment/2026/11/17/nepali-youth-press-cop31-presidency-for-grants-to-rebuild-after-disasters
 Slug: nepali-youth-press-cop31-presidency-for-grants-to-rebuild-after-disasters

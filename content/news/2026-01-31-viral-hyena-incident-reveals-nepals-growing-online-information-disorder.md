@@ -1,7 +1,7 @@
 ---
 Title: Viral hyena incident reveals Nepal’s growing online information disorder
 Date: 2026-01-31
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/01/viral-hyena-incident-reveals-nepals-growing-online-information-disorder/
 Slug: viral-hyena-incident-reveals-nepals-growing-online-information-disorder

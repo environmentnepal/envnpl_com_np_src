@@ -1,7 +1,7 @@
 ---
 Title: Heavy rain, strong winds forecast across Nepal as monsoon holds
 Date: 2026-09-05 03:06
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/heavy-rain-strong-winds-forecast-across-nepal-as-monsoon-holds
 Slug: heavy-rain-strong-winds-forecast-across-nepal-as-monsoon-holds

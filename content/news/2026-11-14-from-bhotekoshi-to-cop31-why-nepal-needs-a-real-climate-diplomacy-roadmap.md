@@ -1,7 +1,7 @@
 ---
 Title: From Bhotekoshi to COP31: Why Nepal needs a real climate diplomacy roadmap
 Date: 2026-11-14 00:00
-Category: climate
+Category: Climate
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/68731/
 Slug: from-bhotekoshi-to-cop31-why-nepal-needs-a-real-climate-diplomacy-roadmap

@@ -1,7 +1,7 @@
 ---
 Title: ‘Holy river’ carries industrial waste & sewage from Nepal to India
 Date: 2026-01-21
-Category: wildlife
+Category: Pollution
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/01/holy-river-carries-industrial-waste-sewage-from-nepal-to-india/
 Slug: holy-river-carries-industrial-waste-sewage-from-nepal-to-india

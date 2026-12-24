@@ -1,7 +1,7 @@
 ---
 Title: ‘I was home alone when the glacier collapsed. My mum called and told me to run’ – This is climate breakdown
 Date: 2026-11-12 12:00
-Category: climate
+Category: Disasters
 Source: The Guardian Environment
 Source_URL: https://www.theguardian.com/environment/ng-interactive/2026/nov/12/nepal-tibet-flood-bidur-this-is-climate-breakdown
 Slug: i-was-home-alone-when-the-glacier-collapsed-my-mum-called-and-told-me-to-run-thi

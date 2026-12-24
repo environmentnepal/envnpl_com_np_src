@@ -1,7 +1,7 @@
 ---
 Title: Experts caution Nepal’s plan to open doors to private zoos
 Date: 2026-04-30
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/04/experts-caution-nepals-plan-to-open-doors-to-private-zoos/
 Slug: experts-caution-nepals-plan-to-open-doors-to-private-zoos

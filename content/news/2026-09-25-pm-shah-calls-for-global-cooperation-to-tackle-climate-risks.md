@@ -1,7 +1,7 @@
 ---
 Title: PM Shah calls for global cooperation to tackle climate risks
 Date: 2026-09-25 03:46
-Category: climate
+Category: Climate
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/pm-shah-calls-for-global-cooperation-to-tackle-climate-risks
 Slug: pm-shah-calls-for-global-cooperation-to-tackle-climate-risks

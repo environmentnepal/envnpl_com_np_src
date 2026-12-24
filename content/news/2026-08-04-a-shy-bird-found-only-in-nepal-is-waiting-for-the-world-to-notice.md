@@ -1,7 +1,7 @@
 ---
 Title: A shy bird found only in Nepal is waiting for the world to notice
 Date: 2026-08-04
-Category: environment
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/08/a-shy-bird-found-only-in-nepal-is-waiting-for-the-world-to-notice/
 Slug: a-shy-bird-found-only-in-nepal-is-waiting-for-the-world-to-notice

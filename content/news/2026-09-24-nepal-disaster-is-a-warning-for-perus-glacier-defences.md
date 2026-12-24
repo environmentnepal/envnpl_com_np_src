@@ -1,7 +1,7 @@
 ---
 Title: Nepal disaster is a warning for Peru’s glacier defences
 Date: 2026-09-24 17:15
-Category: climate
+Category: Disasters
 Source: Dialogue Earth
 Source_URL: https://dialogue.earth/en/climate/nepal-disaster-is-a-warning-for-perus-glacier-defences/
 Slug: nepal-disaster-is-a-warning-for-perus-glacier-defences

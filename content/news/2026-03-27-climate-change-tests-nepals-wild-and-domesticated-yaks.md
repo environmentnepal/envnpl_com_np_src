@@ -1,7 +1,7 @@
 ---
 Title: Climate change tests Nepal’s wild and domesticated yaks
 Date: 2026-03-27
-Category: wildlife
+Category: Climate
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/03/climate-change-tests-nepals-wild-and-domesticated-yaks/
 Slug: climate-change-tests-nepals-wild-and-domesticated-yaks

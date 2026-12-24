@@ -1,7 +1,7 @@
 ---
 Title: PM Shah holds discussion with people's representatives from disaster-hit areas
 Date: 2026-09-16 00:00
-Category: disaster
+Category: Disasters
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/67077/
 Slug: pm-shah-holds-discussion-with-peoples-representatives-from-disaster-hit-areas

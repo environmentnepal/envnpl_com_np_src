@@ -1,7 +1,7 @@
 ---
 Title: Heavy rain, thunderstorms forecast across Nepal as monsoon persists
 Date: 2026-09-18 21:33
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/heavy-rain-thunderstorms-forecast-across-nepal-as-monsoon-persists
 Slug: heavy-rain-thunderstorms-forecast-across-nepal-as-monsoon-persists

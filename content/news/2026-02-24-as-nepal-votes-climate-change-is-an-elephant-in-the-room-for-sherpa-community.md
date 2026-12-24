@@ -1,7 +1,7 @@
 ---
 Title: As Nepal votes, climate change is an elephant in the room for Sherpa community
 Date: 2026-02-24
-Category: wildlife
+Category: Climate
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/02/as-nepal-votes-climate-change-is-an-elephant-in-the-room-for-sherpa-community/
 Slug: as-nepal-votes-climate-change-is-an-elephant-in-the-room-for-sherpa-community

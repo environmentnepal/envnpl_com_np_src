@@ -1,7 +1,7 @@
 ---
 Title: Nepal’s push for mountain climate action features in COP31 draft decision
 Date: 2026-11-17 00:00
-Category: climate
+Category: Climate
 Source: Kathmandu Post
 Source_URL: https://kathmandupost.com/climate-environment/2026/11/17/nepal-s-push-for-mountain-climate-action-features-in-cop31-draft-decision
 Slug: nepals-push-for-mountain-climate-action-features-in-cop31-draft-decision

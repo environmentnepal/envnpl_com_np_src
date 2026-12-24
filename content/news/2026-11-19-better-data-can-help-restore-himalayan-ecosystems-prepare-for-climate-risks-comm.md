@@ -1,7 +1,7 @@
 ---
 Title: Better data can help restore Himalayan ecosystems & prepare for climate risks (commentary)
 Date: 2026-11-19 06:29
-Category: climate
+Category: Climate
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/11/better-data-can-help-restore-himalayan-ecosystems-prepare-for-climate-risks-commentary/
 Slug: better-data-can-help-restore-himalayan-ecosystems-prepare-for-climate-risks-comm

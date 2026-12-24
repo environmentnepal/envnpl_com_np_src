@@ -1,7 +1,7 @@
 ---
 Title: Invasives take over native plant spaces in Nepal’s cities
 Date: 2026-04-09
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/04/invasives-take-over-native-plant-spaces-in-nepals-cities/
 Slug: invasives-take-over-native-plant-spaces-in-nepals-cities

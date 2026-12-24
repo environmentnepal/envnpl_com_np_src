@@ -1,7 +1,7 @@
 ---
 Title: Nepal urges climate justice for Himalayas at COP31
 Date: 2026-11-10 00:00
-Category: climate
+Category: Climate
 Source: Kathmandu Post
 Source_URL: https://kathmandupost.com/climate-environment/2026/11/10/nepal-urges-climate-justice-for-himalayas-at-cop31
 Slug: nepal-urges-climate-justice-for-himalayas-at-cop31

@@ -1,7 +1,7 @@
 ---
 Title: Landslide blocks Mahakali Highway
 Date: 2026-09-10 00:00
-Category: disaster
+Category: Disasters
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/66937/
 Slug: landslide-blocks-mahakali-highway

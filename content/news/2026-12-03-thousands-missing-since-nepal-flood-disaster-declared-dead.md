@@ -1,7 +1,7 @@
 ---
 Title: Thousands missing since Nepal flood disaster declared dead
 Date: 2026-12-03 10:29
-Category: water
+Category: Disasters
 Source: The Guardian Environment
 Source_URL: https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead
 Slug: thousands-missing-since-nepal-flood-disaster-declared-dead

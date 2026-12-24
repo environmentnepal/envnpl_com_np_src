@@ -1,7 +1,7 @@
 ---
 Title: Q&A: China and Nepal should monitor for disasters together
 Date: 2026-12-22 16:11
-Category: disaster
+Category: Disasters
 Source: Dialogue Earth
 Source_URL: https://dialogue.earth/en/climate/qa-china-and-nepal-should-monitor-for-disasters-together/
 Slug: qa-china-and-nepal-should-monitor-for-disasters-together

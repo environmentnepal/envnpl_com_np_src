@@ -1,7 +1,7 @@
 ---
 Title: ‘Not enough’: UN Resident Coordinator denounces pitiful $21.5m climate aid for Nepal
 Date: 2026-11-06 00:00
-Category: climate
+Category: Climate
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/68558/
 Slug: not-enough-un-resident-coordinator-denounces-pitiful-215m-climate-aid-for-nepal

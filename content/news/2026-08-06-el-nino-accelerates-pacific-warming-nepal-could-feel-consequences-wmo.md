@@ -1,7 +1,7 @@
 ---
 Title: As El Niño accelerates Pacific warming Nepal could feel the consequences, warns WMO
 Date: 2026-08-06 00:00
-Category: climate
+Category: Climate
 Source: MyRepublica
 Source_URL: https://myrepublica.nagariknetwork.com/news/as-el-nino-accelerates-pacific-warming-nepal-could-feel-the-consequences-wa-67-97.html
 Slug: el-nino-accelerates-pacific-warming-nepal-could-feel-consequences-wmo

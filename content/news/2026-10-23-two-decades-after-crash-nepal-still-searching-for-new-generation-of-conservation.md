@@ -1,7 +1,7 @@
 ---
 Title: Two decades after crash, Nepal still searching for new generation of conservation visionaries
 Date: 2026-10-23 23:18
-Category: environment
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/short-article/2026/10/two-decades-after-crash-nepal-still-searching-for-new-generation-of-conservation-visionaries/
 Slug: two-decades-after-crash-nepal-still-searching-for-new-generation-of-conservation

@@ -1,7 +1,7 @@
 ---
 Title: What we know about the link between Nepal’s flash floods and our climate crisis
 Date: 2026-09-04 06:00
-Category: climate
+Category: Climate
 Source: The Guardian Environment
 Source_URL: https://www.theguardian.com/environment/2026/sep/03/what-we-know-about-the-link-between-nepals-flash-floods-and-our-climate-crisis
 Slug: what-we-know-about-the-link-between-nepals-flash-floods-and-our-climate-crisis

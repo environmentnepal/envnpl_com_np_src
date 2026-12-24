@@ -1,7 +1,7 @@
 ---
 Title: UN chief urges climate justice and greater support for vulnerable countries
 Date: 2026-11-12 00:00
-Category: climate
+Category: Climate
 Source: Kathmandu Post
 Source_URL: https://kathmandupost.com/climate-environment/2026/11/12/un-chief-urges-climate-justice-and-greater-support-for-vulnerable-countries
 Slug: un-chief-urges-climate-justice-and-greater-support-for-vulnerable-countries

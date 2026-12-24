@@ -1,7 +1,7 @@
 ---
 Title: Low-pressure system in India adds to Nepal's monsoon rainfall
 Date: 2026-09-17 15:30
-Category: climate
+Category: Weather
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/low-pressure-system-in-india-adds-to-nepals-monsoon-rainfall
 Slug: low-pressure-system-in-india-adds-to-nepals-monsoon-rainfall

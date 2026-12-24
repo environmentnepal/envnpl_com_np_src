@@ -1,7 +1,7 @@
 ---
 Title: ‘A flood without rain?’: A Nepal survivor on the ’tsunami’ that swept her home and livelihood away
 Date: 2026-12-05 09:39
-Category: water
+Category: Disasters
 Source: The Guardian Environment
 Source_URL: https://www.theguardian.com/society/2026/dec/05/nepal-survivor-tsunami-lost-home-livelihood
 Slug: a-flood-without-rain-a-nepal-survivor-on-the-tsunami-that-swept-her-home-and-liv

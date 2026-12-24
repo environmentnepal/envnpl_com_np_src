@@ -1,7 +1,7 @@
 ---
 Title: Nepal plans park for ‘problem’ tigers as attacks raise concerns
 Date: 2026-04-24
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/04/nepal-plans-park-for-problem-tigers-as-attacks-raise-concerns/
 Slug: nepal-plans-park-for-problem-tigers-as-attacks-raise-concerns

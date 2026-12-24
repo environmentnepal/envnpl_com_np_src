@@ -1,7 +1,7 @@
 ---
 Title: Decades of warming linked to rock-ice avalanche
 Date: 2026-10-02 16:03
-Category: climate
+Category: Disasters
 Source: The Himalayan Times
 Source_URL: https://thehimalayantimes.com/environment/decades-of-warming-linked-to-rock-ice-avalanche
 Slug: decades-of-warming-linked-to-rock-ice-avalanche

@@ -1,7 +1,7 @@
 ---
 Title: Nepal’s Rhino translocation success in numbers masks habitat struggles
 Date: 2026-07-10
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/short-article/2026/07/nepals-rhino-translocation-success-in-numbers-masks-habitat-struggles/
 Slug: nepals-rhino-translocation-success-in-numbers-masks-habitat-struggles

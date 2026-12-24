@@ -1,7 +1,7 @@
 ---
 Title: Photos: Thousands of small fires worsen winter fog in Nepal
 Date: 2026-12-08 01:26
-Category: disaster
+Category: Pollution
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/short-article/2026/12/photos-thousands-of-small-fires-worsen-winter-fog-in-nepal/
 Slug: photos-thousands-of-small-fires-worsen-winter-fog-in-nepal

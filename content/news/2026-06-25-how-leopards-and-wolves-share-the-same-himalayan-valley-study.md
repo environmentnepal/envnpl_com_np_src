@@ -1,7 +1,7 @@
 ---
 Title: How leopards and wolves share the same Himalayan valley, study
 Date: 2026-06-25
-Category: wildlife
+Category: Wildlife & Parks
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/short-article/2026/06/how-leopards-and-wolves-share-the-same-himalayan-valley-study/
 Slug: how-leopards-and-wolves-share-the-same-himalayan-valley-study

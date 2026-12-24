@@ -1,7 +1,7 @@
 ---
 Title: How nature-based solutions are reviving environment and livelihoods
 Date: 2026-08-12 00:00
-Category: environment
+Category: Forests & Land
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/65289/
 Slug: how-nature-based-solutions-are-reviving-environment-and-livelihoods

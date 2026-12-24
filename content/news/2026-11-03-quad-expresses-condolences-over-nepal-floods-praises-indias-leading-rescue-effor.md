@@ -1,7 +1,7 @@
 ---
 Title: Quad expresses condolences over Nepal floods, praises India's leading rescue efforts
 Date: 2026-11-03 00:00
-Category: water
+Category: Disasters
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/68385/
 Slug: quad-expresses-condolences-over-nepal-floods-praises-indias-leading-rescue-effor

@@ -1,7 +1,7 @@
 ---
 Title: Climate justice: From advocacy to action
 Date: 2026-10-10 00:00
-Category: climate
+Category: Climate
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/67788/
 Slug: climate-justice-from-advocacy-to-action

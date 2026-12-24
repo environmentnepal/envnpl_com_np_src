@@ -1,7 +1,7 @@
 ---
 Title: Nepal’s historic loss and damage allocation falls short of its needs
 Date: 2026-10-27 00:00
-Category: environment
+Category: Climate
 Source: Kathmandu Post
 Source_URL: https://kathmandupost.com/climate-environment/2026/10/27/nepal-s-historic-loss-and-damage-allocation-falls-short-of-its-needs
 Slug: nepals-historic-loss-and-damage-allocation-falls-short-of-its-needs

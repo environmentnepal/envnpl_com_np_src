@@ -1,7 +1,7 @@
 ---
 Title: Nepal’s rhododendron tourism sparks unchecked liquor trade concerns
 Date: 2026-05-26
-Category: wildlife
+Category: Forests & Land
 Source: Mongabay Nepal
 Source_URL: https://news.mongabay.com/2026/05/nepals-rhododendron-tourism-sparks-unchecked-liquor-trade-concerns/
 Slug: nepals-rhododendron-tourism-sparks-unchecked-liquor-trade-concerns

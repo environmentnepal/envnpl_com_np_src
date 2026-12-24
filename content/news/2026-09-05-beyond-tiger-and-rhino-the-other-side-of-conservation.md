@@ -1,7 +1,7 @@
 ---
 Title: Beyond tiger and rhino: The other side of conservation
 Date: 2026-09-05 00:00
-Category: wildlife
+Category: Wildlife & Parks
 Source: The Annapurna Express
 Source_URL: https://theannapurnaexpress.com/story/66865/
 Slug: beyond-tiger-and-rhino-the-other-side-of-conservation
