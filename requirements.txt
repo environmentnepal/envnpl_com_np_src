@@ -1,6 +1,8 @@
-pelican[markdown]
-requests
-beautifulsoup4
-lxml
-pyyaml
-python-frontmatter
+pelican[markdown]==4.12.0
+Markdown==3.10.2
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.1.1
+PyYAML==6.0.3
+pytest==9.2.0
+tzdata

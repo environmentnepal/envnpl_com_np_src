@@ -276,7 +276,8 @@ def queue_for_review(article, reason):
     seen = REVIEW_FILE.read_text(encoding="utf-8") if REVIEW_FILE.exists() else ""
     if json.dumps(article["url"]) in seen: return
     row = {"date": article["date"], "title": article["title"], "source": article["source_name"],
-           "url": article["url"], "category": article["category"], "reason": reason}
+           "url": article["url"], "category": article["category"], "tags": article.get("tags", []),
+           "snippet": clean_snippet(article.get("snippet"), article["title"]), "reason": reason}
     with REVIEW_FILE.open("a", encoding="utf-8") as f: f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 def main(dry_run=False):

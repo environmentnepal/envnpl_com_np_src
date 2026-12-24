@@ -4,6 +4,8 @@
 
 Built with [Pelican](https://blog.getpelican.com/) (Python static site generator). The homepage is a Google-News-style feed of environment headlines from Nepali and international outlets. Each card shows a thumbnail, title, source, date, and category tag, and links **directly to the original publisher's article** (opens in a new tab). EnvironmentNEPAL never republishes full articles — only short summaries are stored as metadata.
 
+**Agents and daily running: read [AGENTS.md](AGENTS.md).**
+
 ## Getting Started
 
 ```bash
@@ -65,8 +67,9 @@ CI auto-deploys on push to `main` — no manual steps needed.
 ├── scripts/           # Scraper engine (runs locally)
 │   ├── scraper.py         # Main news ingestion
 │   ├── dedupe.py          # 3-stage deduplication
-│   ├── sources.yaml       # 14 source configs (national + international)
-│   └── trim_articles.sh   # Trims each batch to the best articles
+│   ├── sources.yaml       # source configs (national + international)
+│   ├── daily.py           # The whole daily job in one command
+│   └── review.py          # Stories waiting for a decision
 ├── themes/            # Pelican templates
 ├── pelicanconf.py     # Dev config
 └── publishconf.py     # Production config
