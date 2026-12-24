@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://environmentnepal.com.np/sitemap.xml
