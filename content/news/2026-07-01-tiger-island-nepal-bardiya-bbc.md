@@ -1,6 +1,6 @@
 Title: Tiger Island: Inside Nepal's Record-Breaking Tiger Sanctuary
 Date: 2026-07-01
-Category: wildlife
+Category: Wildlife & Parks
 Featured: True
 Slug: tiger-island-nepal-bardiya-bbc
 Image: https://ichef.bbci.co.uk/images/ic/480x270/p0npp257.jpg
