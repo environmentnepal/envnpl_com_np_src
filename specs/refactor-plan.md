@@ -1,7 +1,17 @@
 # EnvironmentNEPAL — Refactor Plan & Stack
 
+> **CLOSED on 24 December 2026.** The site was rebuilt and is live. This file is history, not a to-do list. `AGENTS.md` is the current guide.
+>
+> The four questions at the end: Google Analytics is kept and disclosed; Books is kept without the "monthly" claim; the podcast page is gone. Moving the news job to GitHub Actions is still open: decide after seeing how the daily job does on the Mac.
+>
+> Still to do, only when the owner asks:
+> - Park page redesign
+> - Submit the sitemap in Google Search Console (owner only)
+> - Fill in missing summaries (about half the stories)
+> - Decide what to do about news sources that return nothing
+
 > Agreed 2026-11-08 between Claude (Claude Code) and opencode, after a two-round site review.
-> Status: **proposed — awaiting owner approval.** Philosophy in `specs/handoff.md` still applies
+> Original status: proposed. Philosophy in `specs/handoff.md` still applies
 > (static-first, no backend, no LLM dedupe, summary-only content, migration-safe Markdown).
 
 ## 1. Stack
