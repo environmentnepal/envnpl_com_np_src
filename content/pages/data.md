@@ -34,40 +34,40 @@ Summary: Live air quality and links to official environment data for Nepal.
 
 ## Air quality
 
-- [Government air quality monitoring](https://pollution.gov.np/portal/): Readings from official monitoring stations. Department of Environment.
-- [AQICN Nepal map](https://aqicn.org/map/nepal/): Live air quality index map. World Air Quality Index project.
-- [OpenAQ Explorer](https://explore.openaq.org/): Open air quality measurements to view and download. OpenAQ.
+- [Government air quality monitoring](https://pollution.gov.np/portal/){target="_blank" rel="noopener"}: Readings from official monitoring stations. Department of Environment.
+- [AQICN Nepal map](https://aqicn.org/map/nepal/){target="_blank" rel="noopener"}: Live air quality index map. World Air Quality Index project.
+- [OpenAQ Explorer](https://explore.openaq.org/){target="_blank" rel="noopener"}: Open air quality measurements to view and download. OpenAQ.
 
 ## Floods and rain
 
-- [Flood monitoring](https://dhm.gov.np/hydrology/floodMonitoring): River and rainfall status against warning levels. Department of Hydrology and Meteorology.
-- [River Watch](https://www.dhm.gov.np/hydrology/river-watch): River levels by station. Department of Hydrology and Meteorology.
-- [Rainfall Watch map](https://www.dhm.gov.np/hydrology/rainfall-watch-map): Rainfall by station. Department of Hydrology and Meteorology.
-- [Global flood monitoring](https://global-flood.emergency.copernicus.eu/): Satellite flood maps and forecasts. Copernicus, European Union.
+- [Flood monitoring](https://dhm.gov.np/hydrology/floodMonitoring){target="_blank" rel="noopener"}: River and rainfall status against warning levels. Department of Hydrology and Meteorology.
+- [River Watch](https://www.dhm.gov.np/hydrology/river-watch){target="_blank" rel="noopener"}: River levels by station. Department of Hydrology and Meteorology.
+- [Rainfall Watch map](https://www.dhm.gov.np/hydrology/rainfall-watch-map){target="_blank" rel="noopener"}: Rainfall by station. Department of Hydrology and Meteorology.
+- [Global flood monitoring](https://global-flood.emergency.copernicus.eu/){target="_blank" rel="noopener"}: Satellite flood maps and forecasts. Copernicus, European Union.
 
 ## Disasters
 
-- [BIPAD portal](https://bipadportal.gov.np/): Disaster incidents, alerts and losses. Government of Nepal.
-- [NDRRMA](https://ndrrma.gov.np/): The national disaster risk reduction and management authority.
+- [BIPAD portal](https://bipadportal.gov.np/){target="_blank" rel="noopener"}: Disaster incidents, alerts and losses. Government of Nepal.
+- [NDRRMA](https://ndrrma.gov.np/){target="_blank" rel="noopener"}: The national disaster risk reduction and management authority.
 
 ## Fires and forests
 
-- [FIRMS fire map](https://firms.modaps.eosdis.nasa.gov/map/): Active fires seen by satellite. NASA.
-- [Nepal forest loss](https://globalnaturewatch.org/dashboards/country/NPL/): Tree cover and deforestation. Global Nature Watch.
-- [Department of Forests](https://dof.gov.np/): Official forest information. Government of Nepal.
+- [FIRMS fire map](https://firms.modaps.eosdis.nasa.gov/map/){target="_blank" rel="noopener"}: Active fires seen by satellite. NASA.
+- [Nepal forest loss](https://globalnaturewatch.org/dashboards/country/NPL/){target="_blank" rel="noopener"}: Tree cover and deforestation. Global Nature Watch.
+- [Department of Forests](https://dof.gov.np/){target="_blank" rel="noopener"}: Official forest information. Government of Nepal.
 
 ## Glaciers and mountains
 
-- [Regional Database System](https://rds.icimod.org/): Datasets for the Hindu Kush Himalaya. ICIMOD.
-- [Glacial lake inventory, 2020](https://nepal.un.org/en/94752-inventory-glacial-lakes-and-identification-potentially-dangerous-glacial-lakes-nepal-tar): Potentially dangerous lakes in Nepal, China and India. ICIMOD and UNDP.
-- [Glacial Lake Observatory, 2017–2024](https://essd.copernicus.org/articles/18/5143/2026/): Yearly lake dataset for Nepal and shared catchments. Earth System Science Data.
+- [Regional Database System](https://rds.icimod.org/){target="_blank" rel="noopener"}: Datasets for the Hindu Kush Himalaya. ICIMOD.
+- [Glacial lake inventory, 2020](https://nepal.un.org/en/94752-inventory-glacial-lakes-and-identification-potentially-dangerous-glacial-lakes-nepal-tar){target="_blank" rel="noopener"}: Potentially dangerous lakes in Nepal, China and India. ICIMOD and UNDP.
+- [Glacial Lake Observatory, 2017–2024](https://essd.copernicus.org/articles/18/5143/2026/){target="_blank" rel="noopener"}: Yearly lake dataset for Nepal and shared catchments. Earth System Science Data.
 
 ## Parks and wildlife
 
-- [Department of National Parks and Wildlife Conservation](https://dnpwc.gov.np/): Protected areas and species reports. Government of Nepal.
-- [Protected Planet: Nepal](https://www.protectedplanet.net/country/NPL): Protected area coverage. UNEP-WCMC and IUCN.
+- [Department of National Parks and Wildlife Conservation](https://dnpwc.gov.np/){target="_blank" rel="noopener"}: Protected areas and species reports. Government of Nepal.
+- [Protected Planet: Nepal](https://www.protectedplanet.net/country/NPL){target="_blank" rel="noopener"}: Protected area coverage. UNEP-WCMC and IUCN.
 
 ## Open data
 
-- [Open Data Nepal](https://opendatanepal.com/): Free public datasets on Nepal.
-- [National Statistics Office](https://nsonepal.gov.np/): Official statistics. Government of Nepal.
+- [Open Data Nepal](https://opendatanepal.com/){target="_blank" rel="noopener"}: Free public datasets on Nepal.
+- [National Statistics Office](https://nsonepal.gov.np/){target="_blank" rel="noopener"}: Official statistics. Government of Nepal.

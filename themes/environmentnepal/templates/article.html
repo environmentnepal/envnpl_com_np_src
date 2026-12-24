@@ -13,7 +13,7 @@
     {% if own %}<div class="page-body">{{ article.content }}</div>
     {% else %}
     {% if article.snippet %}<p>{{ article.snippet }}</p>{% endif %}
-    <p><a class="button" href="{{ article.source_url|e }}" rel="noopener nofollow">Read it at {{ article.source }}</a></p>
+    <p><a class="button" href="{{ article.source_url|e }}" target="_blank" rel="noopener nofollow">Read it at {{ article.source }}</a></p>
     <p class="meta">This is a summary. {{ SITENAME }} does not republish full articles.</p>
     {% endif %}
 </article>

@@ -1,4 +1,4 @@
-{% macro link(a) %}{% if a.source_url %}<a href="{{ a.source_url|e }}" rel="noopener nofollow">{{ a.title }}</a>{% else %}<a href="{{ SITEURL }}/{{ a.url }}">{{ a.title }}</a>{% endif %}{% endmacro %}
+{% macro link(a) %}{% if a.source_url %}<a href="{{ a.source_url|e }}" target="_blank" rel="noopener nofollow">{{ a.title }}</a>{% else %}<a href="{{ SITEURL }}/{{ a.url }}">{{ a.title }}</a>{% endif %}{% endmacro %}
 
 {% macro meta(a) %}<p class="meta">{{ a.source|default(SITENAME) }}, <time datetime="{{ a.date.strftime('%Y-%m-%d') }}">{{ a.date.day }} {{ a.date.strftime('%b %Y') }}</time></p>{% endmacro %}
 
