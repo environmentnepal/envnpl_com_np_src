@@ -8,5 +8,5 @@ Slug: local-peoples-representatives-from-floods-hit-areas-applaud-federal-govern
 Image: https://annapurnaexpress.prixacdn.net/media/albums/Apex_Iez8xbUyRK.jpg
 Snippet: Local people's representatives from areas affected by the flash floods that struck the Bhotekoshi-Trishuli river system on August 26 have…
 Summary: Local people's representatives from areas affected by the flash floods that struck the Bhotekoshi-Trishuli river system on August 26 have…
-Tags: Policy
+Tags: Policy, Bhote Koshi flood
 ---

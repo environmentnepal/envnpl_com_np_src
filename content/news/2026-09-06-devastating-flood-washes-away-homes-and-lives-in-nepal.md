@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/78032/the-one-who-gave-life-took-
 Slug: devastating-flood-washes-away-homes-and-lives-in-nepal
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

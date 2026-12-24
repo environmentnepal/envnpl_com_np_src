@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/77383/live-updates-eighth-day-of-
 Slug: devastating-flood-1005-dead-3916-missing-after-eight-days
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

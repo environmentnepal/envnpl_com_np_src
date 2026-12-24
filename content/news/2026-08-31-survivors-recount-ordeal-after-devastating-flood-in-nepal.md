@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/77091/the-tragedy-inside-the-tunn
 Slug: survivors-recount-ordeal-after-devastating-flood-in-nepal
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

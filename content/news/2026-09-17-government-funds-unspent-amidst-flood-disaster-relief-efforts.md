@@ -7,5 +7,5 @@ Source_URL: https://english.ratopati.com/story/79683/despite-billions-of-rupees-
 Slug: government-funds-unspent-amidst-flood-disaster-relief-efforts
 Snippet:
 Summary:
-Tags: Policy
+Tags: Policy, Bhote Koshi flood
 ---

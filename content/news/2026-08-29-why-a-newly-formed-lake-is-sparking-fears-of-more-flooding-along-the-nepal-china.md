@@ -7,4 +7,5 @@ Source_URL: https://news.mongabay.com/short-article/2026/08/why-a-newly-formed-l
 Slug: why-a-newly-formed-lake-is-sparking-fears-of-more-flooding-along-the-nepal-china
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

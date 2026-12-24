@@ -32,7 +32,13 @@ The report lists stories the rules were unsure about, each with an ID. **The own
 .venv/bin/python scripts/review.py top "part of a headline"   # the owner's choice for the weekly headline
 ```
 
-Then publish the decisions:
+## The weekly digest
+
+You don't write or curate it. The site makes it from the week's stories (Sunday to Saturday, Nepal time) and shows the new one early on Sunday. The site also picks the top story. The REPORT names that story and the other choices. Pass this on, so the owner can choose another one with `review.py top`. If the owner says nothing, leave it. Choosing after Sunday also works: the page changes when you publish.
+
+## Publishing the owner's decisions
+
+After `keep`, `drop` or `top`:
 
 ```bash
 git add content/news data/review.jsonl

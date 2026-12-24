@@ -75,7 +75,8 @@ POLICY = r"polic(y|ies)|laws?|ordinance|government|ministry|minister|parliament\
 PLACES = {"Kathmandu": r"kathmandu|guheshwori", "Chitwan": r"chitwan|narayani", "Bardiya": r"bardiya", "Parsa": r"parsa national park|parsa",
           "Langtang": r"langtang", "Rasuwa": r"rasuwa\w*|timure|syaprubesi", "Karnali": r"karnali", "Koshi": r"(?<!bhote )koshi",
           "Everest region": r"everest|khumbu|sagarmatha", "Shuklaphanta": r"shuklaphanta"}
-FLOOD_EVENT = r"bhote\s?koshi|bhoteskoshi|rasuwa\w*|trishuli|nepal[- ]tibet|betrawati|timure|devighat|august.s flood"
+# "flood victims" and similar mean this flood for now. Remove those words before the 2027 monsoon.
+FLOOD_EVENT = r"flood[- ](?:victims?|survivors?|affected|hit)|devastating floods?|post-flood|bhote\s?koshi|bhoteskoshi|rasuwa\w*|trishuli|nepal[- ]tibet|betrawati|timure|devighat|august.s flood"
 
 
 HAZARD = (r"floods?|flooding|flooded|landslides?|avalanches?|rock-ice|earthquakes?|quake|seismolog\w+|glacial lakes?|glofs?|outburst|disasters?|"

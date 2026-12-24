@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/76946/family-searching-for-relati
 Slug: flood-and-landslide-devastation-families-search-hospitals-for-missing-loved-ones
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

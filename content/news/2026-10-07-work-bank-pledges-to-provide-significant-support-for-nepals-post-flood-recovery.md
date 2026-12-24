@@ -8,4 +8,5 @@ Slug: work-bank-pledges-to-provide-significant-support-for-nepals-post-flood-rec
 Image: https://annapurnaexpress.prixacdn.net/media/albums/World_Bank_chief_SwYoYacSv9.jpg
 Snippet: World Bank has expressed commitment to provide significant support for the reconstruction efforts of Nepal after the August 26 flash flood.
 Summary: World Bank has expressed commitment to provide significant support for the reconstruction efforts of Nepal after the August 26 flash flood.
+Tags: Bhote Koshi flood
 ---

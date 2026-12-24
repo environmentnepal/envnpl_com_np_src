@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/78221/fearless-nature-the-one-who
 Slug: nurse-prakriti-timilsina-details-300-flood-victims-bodies-and-assists-in-dna-col
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

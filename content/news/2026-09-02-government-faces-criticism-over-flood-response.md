@@ -7,5 +7,5 @@ Source_URL: https://english.ratopati.com/story/77513/opposition-parties-conclude
 Slug: government-faces-criticism-over-flood-response
 Snippet:
 Summary:
-Tags: Policy
+Tags: Policy, Bhote Koshi flood
 ---

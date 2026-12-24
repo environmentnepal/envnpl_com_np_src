@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/77509/rasuwa-flood-huge-damage-to
 Slug: devastating-flood-causes-irreparable-damage-to-livestock-sector
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

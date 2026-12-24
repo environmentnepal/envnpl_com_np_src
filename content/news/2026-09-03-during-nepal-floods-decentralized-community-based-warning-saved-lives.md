@@ -7,4 +7,5 @@ Source_URL: https://news.mongabay.com/2026/09/during-nepal-floods-decentralized-
 Slug: during-nepal-floods-decentralized-community-based-warning-saved-lives
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

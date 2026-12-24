@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/77290/the-relevant-company-was-al
 Slug: companies-to-participate-in-flood-affected-hydropower-project-rescue-efforts
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

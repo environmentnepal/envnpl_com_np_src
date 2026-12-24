@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/77661/how-are-decomposed-bodies-i
 Slug: dna-profiling-intensified-for-identification-of-flood-victims
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

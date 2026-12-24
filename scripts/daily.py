@@ -12,14 +12,18 @@ import subprocess
 import sys
 import tempfile
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
+from types import SimpleNamespace
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from classify import CATEGORIES  # noqa: E402
 from news_files import read  # noqa: E402
 from review import waiting  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from digest import _sunday, weekly  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 NEWS, REVIEW = ROOT / "content/news", ROOT / "data/review.jsonl"
@@ -70,6 +74,27 @@ def drive_responds():
         return probe.wait(timeout=20) == 0
     except subprocess.TimeoutExpired:
         return False
+
+
+def digest_report(today=None):
+    """Which story leads the digest that is online, and which would lead the next one."""
+    today = today or datetime.now(ZoneInfo("Asia/Kathmandu")).date()
+    stories = []
+    for path in NEWS.glob("*.md"):
+        m, _ = read(path)
+        if m.get("Source") and m.get("Status", "published") == "published":
+            stories.append(SimpleNamespace(title=m["Title"], date=datetime.fromisoformat(m["Date"]), category=m["Category"],
+                                           source=m["Source"], snippet=m.get("Snippet", ""), top_story=m.get("Top_Story", "")))
+    now, following = weekly(stories, today), weekly(stories, _sunday(today) + timedelta(days=7))
+    lines = []
+    if now:
+        lines.append(f"Digest online now ({now['label']}): top story is \"{now['lead'].title}\"")
+    if following and following["start"] == _sunday(today):
+        lines.append(f"Next digest ({following['label']}, appears Sunday): {len(following['stories'])} stories so far. Top story would be \"{following['lead'].title}\"")
+        lines += [f"  other choice: {a.title} ({a.source})" for a in following["stories"] if a is not following["lead"]]
+    else:
+        lines.append("Next digest: no stories yet this week.")
+    return lines
 
 
 def main(push):
@@ -138,6 +163,7 @@ def main(push):
     for path, why in bad.items():
         print(f"Not published, {why}: {path.name}")
     print(f"Sources that returned nothing: {', '.join(dict.fromkeys(quiet)) or 'none'}")
+    print("\n".join(digest_report()))
     todo = waiting()
     print(f"Waiting for the owner's decision: {len(todo)}")
     for row in todo:

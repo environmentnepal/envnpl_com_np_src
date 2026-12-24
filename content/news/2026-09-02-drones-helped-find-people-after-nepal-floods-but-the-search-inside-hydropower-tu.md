@@ -7,4 +7,5 @@ Source_URL: https://news.mongabay.com/short-article/2026/09/drones-helped-find-p
 Slug: drones-helped-find-people-after-nepal-floods-but-the-search-inside-hydropower-tu
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

@@ -7,4 +7,5 @@ Source_URL: https://news.mongabay.com/short-article/2026/09/trading-food-for-med
 Slug: trading-food-for-medicine-and-crossing-the-river-by-zip-line-are-part-of-life-in
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

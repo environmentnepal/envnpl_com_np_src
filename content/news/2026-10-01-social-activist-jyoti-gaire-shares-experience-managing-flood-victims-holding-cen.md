@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/81751/a-sister-cried-profusely-af
 Slug: social-activist-jyoti-gaire-shares-experience-managing-flood-victims-holding-cen
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

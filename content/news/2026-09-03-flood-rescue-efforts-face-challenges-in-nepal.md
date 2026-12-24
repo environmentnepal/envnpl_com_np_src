@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/77689/practices-adopted-in-variou
 Slug: flood-rescue-efforts-face-challenges-in-nepal
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

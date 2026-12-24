@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/77456/floods-cause-unimaginable-d
 Slug: flood-causes-billions-in-insurance-claims-in-nepal
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

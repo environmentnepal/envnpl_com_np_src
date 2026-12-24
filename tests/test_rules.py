@@ -142,3 +142,10 @@ def test_collections():
     assert belongs(story(23, "Climate", "COP31 concludes without agreement", month=11), cop)
     first, rest = arrange([good, story(28, "Disasters", "10 dead, 1 missing in Baglung landslide", month=9)], monsoon)
     assert first == [good] and len(rest) == 1
+
+
+def test_report_names_current_and_next_digest():
+    from daily import digest_report
+    lines = "\n".join(digest_report(date(2026, 12, 24)))
+    assert "13 to 19 December 2026" in lines and "Flood Victims' Resettlement" in lines
+    assert "Next digest" in lines

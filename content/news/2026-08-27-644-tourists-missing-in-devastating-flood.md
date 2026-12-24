@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/76677/the-number-of-people-missin
 Slug: 644-tourists-missing-in-devastating-flood
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

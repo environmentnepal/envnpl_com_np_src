@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/78828/4-bodies-found-in-timure-kh
 Slug: 1385-bodies-recovered-after-devastating-flood
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

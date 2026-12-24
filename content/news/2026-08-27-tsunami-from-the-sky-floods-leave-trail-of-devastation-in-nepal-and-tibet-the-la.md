@@ -8,4 +8,5 @@ Slug: tsunami-from-the-sky-floods-leave-trail-of-devastation-in-nepal-and-tibet-
 Image: https://i.guim.co.uk/img/media/0781ef8ca85cdc57d4de091275b7a45f960446e8/1104_127_3991_3192/master/3991.jpg?width=140&quality=85&auto=format&fit=max&s=1cfa05b61020f21d9017667b9327dac6
 Snippet: Hundreds of people are missing or have been killed after a catastrophic flash flood hit Nepal and Tibet on Wednesday.
 Summary: Hundreds of people are missing or have been killed after a catastrophic flash flood hit Nepal and Tibet on Wednesday.
+Tags: Bhote Koshi flood
 ---

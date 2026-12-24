@@ -7,4 +7,5 @@ Source_URL: https://news.mongabay.com/2026/09/nepals-flood-disaster-puts-its-hyd
 Slug: nepals-flood-disaster-puts-its-hydropower-first-strategy-exports-to-the-test
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

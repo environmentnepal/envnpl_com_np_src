@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/78969/735-billion-rupees-challeng
 Slug: flood-causes-unprecedented-damage-to-road-and-transport-infrastructure
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

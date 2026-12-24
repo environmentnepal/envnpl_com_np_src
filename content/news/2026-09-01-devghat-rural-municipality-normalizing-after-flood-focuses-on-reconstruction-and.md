@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/77291/situation-returning-to-norm
 Slug: devghat-rural-municipality-normalizing-after-flood-focuses-on-reconstruction-and
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

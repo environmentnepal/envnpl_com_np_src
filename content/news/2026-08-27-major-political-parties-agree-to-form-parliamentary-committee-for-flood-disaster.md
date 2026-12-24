@@ -7,5 +7,5 @@ Source_URL: https://english.ratopati.com/story/76657/all-party-meeting-agrees-to
 Slug: major-political-parties-agree-to-form-parliamentary-committee-for-flood-disaster
 Snippet:
 Summary:
-Tags: Policy
+Tags: Policy, Bhote Koshi flood
 ---

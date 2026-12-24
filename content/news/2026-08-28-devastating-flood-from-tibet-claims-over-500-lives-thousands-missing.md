@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/76930/what-i-experienced-after-re
 Slug: devastating-flood-from-tibet-claims-over-500-lives-thousands-missing
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

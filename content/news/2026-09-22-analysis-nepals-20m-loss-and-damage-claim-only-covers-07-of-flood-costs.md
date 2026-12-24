@@ -7,5 +7,5 @@ Source_URL: https://www.carbonbrief.org/analysis-nepals-20m-loss-and-damage-clai
 Slug: analysis-nepals-20m-loss-and-damage-claim-only-covers-07-of-flood-costs
 Snippet: The Nepali government has requested $20m from the UN fund for “loss and damage”, following the devastating floods that…
 Summary: The Nepali government has requested $20m from the UN fund for “loss and damage”, following the devastating floods that…
-Tags: Policy
+Tags: Policy, Bhote Koshi flood
 ---

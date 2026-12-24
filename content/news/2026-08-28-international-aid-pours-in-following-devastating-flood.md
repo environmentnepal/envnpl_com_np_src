@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/76906/global-solidarity-for-suppo
 Slug: international-aid-pours-in-following-devastating-flood
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---

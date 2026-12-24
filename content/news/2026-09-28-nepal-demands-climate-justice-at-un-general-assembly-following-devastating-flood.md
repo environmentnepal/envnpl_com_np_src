@@ -7,4 +7,5 @@ Source_URL: https://english.ratopati.com/story/81343/continue-to-sing-the-praise
 Slug: nepal-demands-climate-justice-at-un-general-assembly-following-devastating-flood
 Snippet:
 Summary:
+Tags: Bhote Koshi flood
 ---
