@@ -54,6 +54,13 @@ def test_missing_document_is_not_a_disaster():
     assert decide("Morang Investigation Widens in Missing Land Title Deed Case", "", "Ratopati English").category != "Disasters"
 
 
+def test_monsoon_session_is_not_weather():
+    # "Monsoon session" is a sitting of parliament, not the rainy season; the rest of the headline still sorts it.
+    d = decide("Monsoon session passes forest bill", "", "Ratopati English")
+    assert d.category == "Forests & Land" and d.category != "Weather"
+    assert decide("Five Bills Registered in Federal Parliament After Monsoon Session End", "", "Ratopati English").status == "drop"
+
+
 sys.path.insert(0, str(ROOT))
 from datetime import date, datetime  # noqa: E402
 from types import SimpleNamespace  # noqa: E402
@@ -139,6 +146,7 @@ def test_collections():
     assert belongs(good, monsoon)
     assert not belongs(story(3, "Weather", "Heavy rain likely in six provinces as monsoon persists in Nepal", month=9), monsoon)
     assert not belongs(story(3, "Weather", "Monsoon returns", month=12), monsoon)
+    assert not belongs(story(20, "Forests & Land", "Monsoon session passes forest bill", month=9), monsoon)
     assert belongs(story(23, "Climate", "COP31 concludes without agreement", month=11), cop)
     first, rest = arrange([good, story(28, "Disasters", "10 dead, 1 missing in Baglung landslide", month=9)], monsoon)
     assert first == [good] and len(rest) == 1

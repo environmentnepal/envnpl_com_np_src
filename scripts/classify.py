@@ -32,7 +32,7 @@ TOPICS = {
         (r"washe[sd]|swept|swe+ps|devastat\w+", 1), (r"wildfires?|massive fire|lightning", 2),
         (r"bridges?|highways?|roads?", 1), (r"bhote\s?koshi|bhoteskoshi", 2)],
     "Weather": [
-        (r"cold wave|snowfall", 4), (r"heavy rain\w*|light rain|rainfall|rain|rainy|drizzle", 3), (r"monsoon", 3), (r"weather|forecast\w*|dhm|precipitation|outlooks?", 3),
+        (r"cold wave|snowfall", 4), (r"heavy rain\w*|light rain|rainfall|rain|rainy|drizzle", 3), (r"monsoon(?!\s+session)", 3), (r"weather|forecast\w*|dhm|precipitation|outlooks?", 3),
         (r"thunderstorms?|gusty|cyclones?|snowstorms?|low-pressure|winds?", 2), (r"heat|°c|winter", 1), (r"dry spell|parched|drought", 3)],
     "Climate": [
         (r"climate change|climate crisis|global warming|climate breakdown", 4), (r"climate", 3), (r"climate (justice|finance|funding|compensation)", 3), (r"cop[- ]?\d\d", 5),
@@ -80,7 +80,7 @@ FLOOD_EVENT = r"flood[- ](?:victims?|survivors?|affected|hit)|devastating floods
 
 
 HAZARD = (r"floods?|flooding|flooded|landslides?|avalanches?|rock-ice|earthquakes?|quake|seismolog\w+|glacial lakes?|glofs?|outburst|disasters?|"
-          r"catastroph\w+|bhote\s?koshi|bhoteskoshi|rasuwa\w*|\w*fires?|lightning|storms?|devastat\w+|swept|washe[sd]|parched|monsoon|morgue")
+          r"catastroph\w+|bhote\s?koshi|bhoteskoshi|rasuwa\w*|\w*fires?|lightning|storms?|devastat\w+|swept|washe[sd]|parched|monsoon(?!\s+session)|morgue")
 
 
 def _has(pattern, text, flags=re.I):

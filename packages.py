@@ -21,7 +21,7 @@ COLLECTIONS = [
          start=["The deal didn", "five key messages", "only covers 0.7%"]),
     dict(name="Monsoon 2026", title="Monsoon 2026",
          intro="The season from its late start to its late end: forecasts, floods and landslides. Daily weather bulletins are left out.",
-         match=r"monsoon|landslides?|heavy rain|rainy|cyclone|flash floods?|kaligandaki|budhi gandaki|lalbakaiya|flood risk|flood and erosion", skip=ROUTINE, since=date(2026, 5, 15), until=date(2026, 10, 31),
+         match=r"monsoon(?!\s+session)|landslides?|heavy rain|rainy|cyclone|flash floods?|kaligandaki|budhi gandaki|lalbakaiya|flood risk|flood and erosion", skip=ROUTINE, since=date(2026, 5, 15), until=date(2026, 10, 31),
          without="Bhote Koshi flood", start=["12 days later than average", "Resulting in 21 Deaths", "unusually rainy spring"]),
     dict(name="Glaciers and glacial lakes", title="Glaciers and glacial lakes",
          intro="Shrinking ice, growing lakes and the floods they can cause across the Himalaya.",
